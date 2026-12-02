@@ -1,22 +1,22 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generated_at": "2026-11-30T18:08:19.388933+00:00",
-    "total_count": 300,
-    "active_count": 26,
-    "open_count": 25,
+    "generated_at": "2026-12-02T01:02:44.529845+00:00",
+    "total_count": 311,
+    "active_count": 25,
+    "open_count": 24,
     "upcoming_count": 1,
-    "ended_count": 49,
-    "unknown_count": 225,
+    "ended_count": 51,
+    "unknown_count": 235,
     "sources": {
       "Devfolio": 39,
-      "Devpost": 36,
-      "Unstop": 225
+      "Devpost": 37,
+      "Unstop": 235
     },
     "formats": {
-      "Online": 52,
-      "In-Person": 134,
-      "Hybrid": 113,
+      "Online": 53,
+      "In-Person": 141,
+      "Hybrid": 116,
       "Unknown": 1
     },
     "benefits_count": 0,
@@ -45,54 +45,6 @@
   },
   "hackathons": [
     {
-      "id": "214cecbfbf2a16fe4a1488c5409bbe74cd89c6d016e4f564eabe5d607a2fd178",
-      "fingerprint": "214cecbfbf2a16fe4a1488c5409bbe74cd89c6d016e4f564eabe5d607a2fd178",
-      "name": "Founders' House Kolkata",
-      "title": "Founders' House Kolkata",
-      "link": "https://founders-house-kolkata.devfolio.co",
-      "url": "https://founders-house-kolkata.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-11-30T18:29:00+00:00",
-      "reg_starts_at": "2026-11-08T18:30:00+00:00",
-      "reg_ends_at": "2026-11-30T18:29:00+00:00",
-      "starts_at": "2026-11-08T18:30:00+00:00",
-      "ends_at": "2026-11-30T18:29:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 631 participants",
-      "tags": [
-        "no restrictions"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "open",
-      "benefits": [],
-      "created_at": "2026-11-09T14:58:43.523812+00:00",
-      "updated_at": "2026-11-30T18:08:15.199425+00:00"
-    },
-    {
-      "id": "84e36c7270ee4e50ca3c7570c215a00778987f7f4b53833c6aacad3f93733a9c",
-      "fingerprint": "84e36c7270ee4e50ca3c7570c215a00778987f7f4b53833c6aacad3f93733a9c",
-      "name": "Health Hackathon 3.0",
-      "title": "Health Hackathon 3.0",
-      "link": "https://health-hackathon.devfolio.co",
-      "url": "https://health-hackathon.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-11-30T18:29:00+00:00",
-      "reg_starts_at": "2026-10-29T18:30:00+00:00",
-      "reg_ends_at": "2026-11-30T18:29:00+00:00",
-      "starts_at": "2027-01-28T03:30:00+00:00",
-      "ends_at": "2027-01-29T10:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 272 participants",
-      "tags": [
-        "no restrictions"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "open",
-      "benefits": [],
-      "created_at": "2026-11-09T14:58:43.524431+00:00",
-      "updated_at": "2026-11-30T18:08:15.199692+00:00"
-    },
-    {
       "id": "4c18a8ba5227db9b0c4b62e2447288a046aff8a26f26b790e22a36dc549021a0",
       "fingerprint": "4c18a8ba5227db9b0c4b62e2447288a046aff8a26f26b790e22a36dc549021a0",
       "name": "UDAYA 2.O",
@@ -105,7 +57,7 @@
       "reg_ends_at": "2026-12-02T18:29:00+00:00",
       "starts_at": "2026-12-04T02:15:00+00:00",
       "ends_at": "2026-12-04T14:15:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 412 participants",
+      "description": "Devfolio Hackathon (In-Person) • 532 participants",
       "tags": [
         "ai",
         "design"
@@ -115,7 +67,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-25T16:40:32.925479+00:00",
-      "updated_at": "2026-11-30T18:08:15.199905+00:00"
+      "updated_at": "2026-12-02T01:02:38.926732+00:00"
     },
     {
       "id": "e66bffdd70c42bee6283fedea730b7f6ec34eba309f0753e1af742e0509c3006",
@@ -129,9 +81,10 @@
       "reg_starts_at": "2026-11-24T03:30:00+00:00",
       "reg_ends_at": "2026-12-03T18:29:00+00:00",
       "starts_at": "2026-12-05T03:30:00+00:00",
-      "ends_at": "2026-12-05T10:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 77 participants",
+      "ends_at": "2026-12-07T04:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 103 participants",
       "tags": [
+        "design",
         "no restrictions"
       ],
       "prize": "Unknown",
@@ -139,7 +92,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-24T16:52:54.551324+00:00",
-      "updated_at": "2026-11-30T18:08:15.200106+00:00"
+      "updated_at": "2026-12-02T01:02:38.927060+00:00"
     },
     {
       "id": "2f0544e1c14cb6dc0baf94042c1fcb466e26be854a1417a32491562e13161138",
@@ -165,7 +118,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-31T11:34:38.445501+00:00",
-      "updated_at": "2026-11-30T18:08:13.705642+00:00"
+      "updated_at": "2026-12-02T01:02:38.534800+00:00"
     },
     {
       "id": "8f6df905fbcdaa201755734247cec2c511afe62e038bc8781be56c333d585caf",
@@ -180,7 +133,7 @@
       "reg_ends_at": "2026-12-05T18:29:00+00:00",
       "starts_at": "2027-01-02T04:30:00+00:00",
       "ends_at": "2027-01-03T04:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 732 participants",
+      "description": "Devfolio Hackathon (In-Person) • 783 participants",
       "tags": [
         "no restrictions"
       ],
@@ -189,7 +142,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-17T06:40:39.328858+00:00",
-      "updated_at": "2026-11-30T18:08:15.200300+00:00"
+      "updated_at": "2026-12-02T01:02:38.927310+00:00"
     },
     {
       "id": "9b9a3fca3dad19bdc3eee5de3ff19eb7a8fac99d9e5f934c4419cd1f86075a83",
@@ -215,7 +168,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-16T14:33:51.088862+00:00",
-      "updated_at": "2026-11-30T18:08:13.706592+00:00"
+      "updated_at": "2026-12-02T01:02:38.535799+00:00"
     },
     {
       "id": "36437adb22c8fbd6661299354d5584206b01a45435b00c2edc2b50a2bbb0fe50",
@@ -240,7 +193,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-13T13:47:55.141998+00:00",
-      "updated_at": "2026-11-30T18:08:13.706263+00:00"
+      "updated_at": "2026-12-02T01:02:38.535424+00:00"
     },
     {
       "id": "9e5134e9527f7ce1c79637568bfb1c5b707fe02eed6d173581fa9ad758b4d9a4",
@@ -255,7 +208,7 @@
       "reg_ends_at": "2026-12-08T18:29:00+00:00",
       "starts_at": "2026-12-09T12:30:00+00:00",
       "ends_at": "2026-12-10T14:30:00+00:00",
-      "description": "Devfolio Hackathon (Online) • 318 participants",
+      "description": "Devfolio Hackathon (Online) • 393 participants",
       "tags": [
         "no restrictions"
       ],
@@ -264,7 +217,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-22T13:56:06.851960+00:00",
-      "updated_at": "2026-11-30T18:08:15.200516+00:00"
+      "updated_at": "2026-12-02T01:02:38.927546+00:00"
     },
     {
       "id": "4f8f68c89faaa9bcb36413956a33d9663d133c212aa1ca482e36d57be30221f1",
@@ -279,7 +232,7 @@
       "reg_ends_at": "2026-12-09T17:00:00+00:00",
       "starts_at": "2026-12-26T01:00:00+00:00",
       "ends_at": "2026-12-27T01:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 140 participants",
+      "description": "Devfolio Hackathon (In-Person) • 153 participants",
       "tags": [
         "ai",
         "blockchain",
@@ -290,7 +243,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-11T13:26:09.974425+00:00",
-      "updated_at": "2026-11-30T18:08:15.200709+00:00"
+      "updated_at": "2026-12-02T01:02:38.927779+00:00"
     },
     {
       "id": "69cad48b5fe87bd96372967720dd4798562ed15bad6573de059d4e3dd3cdab64",
@@ -305,7 +258,7 @@
       "reg_ends_at": "2026-12-10T18:29:00+00:00",
       "starts_at": "2027-01-03T05:00:00+00:00",
       "ends_at": "2027-01-04T05:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 655 participants",
+      "description": "Devfolio Hackathon (In-Person) • 667 participants",
       "tags": [
         "ai",
         "fintech",
@@ -316,7 +269,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-25T10:33:38.341549+00:00",
-      "updated_at": "2026-11-30T18:08:15.201085+00:00"
+      "updated_at": "2026-12-02T01:02:38.928266+00:00"
     },
     {
       "id": "c99a4cd6ce44d1a74487113540794792238acdb173c7e7e2e0018c0f7e882cd4",
@@ -331,7 +284,7 @@
       "reg_ends_at": "2026-12-10T18:29:00+00:00",
       "starts_at": "2026-12-11T16:30:00+00:00",
       "ends_at": "2026-12-13T06:30:00+00:00",
-      "description": "Devfolio Hackathon (Online) • 2204 participants",
+      "description": "Devfolio Hackathon (Online) • 2251 participants",
       "tags": [
         "no restrictions"
       ],
@@ -340,7 +293,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-22T11:00:23.559297+00:00",
-      "updated_at": "2026-11-30T18:08:15.200897+00:00"
+      "updated_at": "2026-12-02T01:02:38.928034+00:00"
     },
     {
       "id": "1cbf0e60288b6a929d35760c9fe6b36cd61c67ee64f01b10b69a71c1f43bff5d",
@@ -369,6 +322,32 @@
       "updated_at": "2026-11-28T14:56:28.843784+00:00"
     },
     {
+      "id": "dd1481d739473af213ea61562fef35a48323c8391d3b9cafb6cdf22c3e5f7718",
+      "fingerprint": "dd1481d739473af213ea61562fef35a48323c8391d3b9cafb6cdf22c3e5f7718",
+      "name": "Relate by Neo4j Hackathon",
+      "title": "Relate by Neo4j Hackathon",
+      "link": "https://relate.devpost.com",
+      "url": "https://relate.devpost.com",
+      "source": "Devpost",
+      "deadline": "2026-12-11T00:00:00",
+      "reg_starts_at": "2026-11-11T00:00:00",
+      "reg_ends_at": "2026-12-11T00:00:00",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "Neo4j",
+      "tags": [
+        "databases",
+        "machine learning/ai",
+        "productivity"
+      ],
+      "prize": "$<span data-currency-value>0</span>",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-02T01:02:38.536565+00:00",
+      "updated_at": "2026-12-02T01:02:38.536565+00:00"
+    },
+    {
       "id": "09074ac387e7f329e8feb8854b594110425971fc552cd63fe9a832382fd3efbc",
       "fingerprint": "09074ac387e7f329e8feb8854b594110425971fc552cd63fe9a832382fd3efbc",
       "name": "Hackfinity27",
@@ -381,7 +360,7 @@
       "reg_ends_at": "2026-12-14T18:30:00+00:00",
       "starts_at": "2026-12-15T19:15:00+00:00",
       "ends_at": "2026-12-18T19:30:00+00:00",
-      "description": "Devfolio Hackathon (Online) • 36 participants",
+      "description": "Devfolio Hackathon (Online) • 46 participants",
       "tags": [
         "no restrictions"
       ],
@@ -390,7 +369,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-30T18:08:15.201274+00:00",
-      "updated_at": "2026-11-30T18:08:15.201274+00:00"
+      "updated_at": "2026-12-02T01:02:38.928499+00:00"
     },
     {
       "id": "0127ac5eae6c082f9987392ed093712e7afd2912110e25167f3413fca4ca5855",
@@ -416,7 +395,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-03T13:29:20.774862+00:00",
-      "updated_at": "2026-11-30T18:08:13.706433+00:00"
+      "updated_at": "2026-12-02T01:02:38.535615+00:00"
     },
     {
       "id": "510f40fbb141a621d9c3c4558d5bf0ae395e3f5336703ef764b02e9b56428d9b",
@@ -431,7 +410,7 @@
       "reg_ends_at": "2026-12-15T18:29:00+00:00",
       "starts_at": "2027-01-30T04:30:00+00:00",
       "ends_at": "2027-01-31T11:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 98 participants",
+      "description": "Devfolio Hackathon (In-Person) • 218 participants",
       "tags": [
         "no restrictions"
       ],
@@ -440,7 +419,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-01T12:31:26.451085+00:00",
-      "updated_at": "2026-11-10T14:09:40.310641+00:00"
+      "updated_at": "2026-12-02T01:02:38.928725+00:00"
     },
     {
       "id": "50856b52cba96a63981b946ab54abb5e3908dd0bb0c055c4753f3da0922c1011",
@@ -466,7 +445,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-03T13:29:20.775053+00:00",
-      "updated_at": "2026-11-30T18:08:13.707042+00:00"
+      "updated_at": "2026-12-02T01:02:38.536382+00:00"
     },
     {
       "id": "cb77c2c325c20344b67fb15fff49972a0f2b1de2941956a37ad473de0b66a95f",
@@ -492,7 +471,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-30T11:59:49.632327+00:00",
-      "updated_at": "2026-11-30T18:08:13.706100+00:00"
+      "updated_at": "2026-12-02T01:02:38.535213+00:00"
     },
     {
       "id": "a3b585f2c17176e89d5a33df0a7a7136477999b9c64e24313b9b12e2d303b31b",
@@ -505,9 +484,9 @@
       "deadline": "2026-12-28T18:29:00+00:00",
       "reg_starts_at": "2026-11-08T02:15:00+00:00",
       "reg_ends_at": "2026-12-28T18:29:00+00:00",
-      "starts_at": "2027-01-29T02:30:00+00:00",
-      "ends_at": "2027-01-30T14:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 19 participants",
+      "starts_at": "2027-02-05T02:30:00+00:00",
+      "ends_at": "2027-02-06T14:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 442 participants",
       "tags": [
         "no restrictions"
       ],
@@ -516,7 +495,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-31T11:34:39.825815+00:00",
-      "updated_at": "2026-11-08T12:38:25.864349+00:00"
+      "updated_at": "2026-12-02T01:02:38.928968+00:00"
     },
     {
       "id": "179e4ea600162dbf4a1f0f065dec56a2188aefa47de550b3cae1069a38d24356",
@@ -614,7 +593,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-15T13:19:43.632738+00:00",
-      "updated_at": "2026-11-30T18:08:13.706745+00:00"
+      "updated_at": "2026-12-02T01:02:38.536006+00:00"
     },
     {
       "id": "6c9e494e6f6bf54ef3d509dfb18ff9d62e59863d3e432af828e35310b02e265d",
@@ -640,7 +619,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-20T14:47:24.863890+00:00",
-      "updated_at": "2026-11-30T18:08:13.706895+00:00"
+      "updated_at": "2026-12-02T01:02:38.536196+00:00"
     },
     {
       "id": "6c52ebb88ad663cfce6e87bc2b840cd0b697f70cc1b2a4b3955b14f3baed5ad7",
@@ -5643,6 +5622,226 @@
       "updated_at": "2026-11-30T18:08:19.343254+00:00"
     },
     {
+      "id": "63f95e8113575ac943cb0660d04b181df45b1e9592799bc8fc59d1dce0ccae9a",
+      "fingerprint": "63f95e8113575ac943cb0660d04b181df45b1e9592799bc8fc59d1dce0ccae9a",
+      "name": "Clone Hackathon",
+      "title": "Clone Hackathon",
+      "link": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
+      "url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489466+00:00"
+    },
+    {
+      "id": "0f262a7e7ba05ea05555f037c3768039b74c6c699a331c49df05df93c6314d13",
+      "fingerprint": "0f262a7e7ba05ea05555f037c3768039b74c6c699a331c49df05df93c6314d13",
+      "name": "Aurelion 2.0 International AI Innovation Camp and Hackathon",
+      "title": "Aurelion 2.0 International AI Innovation Camp and Hackathon",
+      "link": "https://unstop.com/hackathons/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--1839104",
+      "url": "https://unstop.com/hackathons/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--1839104",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489557+00:00"
+    },
+    {
+      "id": "96993ba3d2c65fefdc9cc253ebf8a24f595d61a7a66f12165e806cd527dda7e5",
+      "fingerprint": "96993ba3d2c65fefdc9cc253ebf8a24f595d61a7a66f12165e806cd527dda7e5",
+      "name": "Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon",
+      "title": "Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon",
+      "link": "https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-zero-g-hacks-1837449",
+      "url": "https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-zero-g-hacks-1837449",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489584+00:00"
+    },
+    {
+      "id": "7bf3ae3532044a1cc528b606ad6a902f001dc3140666dac43430053a68b3b57b",
+      "fingerprint": "7bf3ae3532044a1cc528b606ad6a902f001dc3140666dac43430053a68b3b57b",
+      "name": "GENESIS 6",
+      "title": "GENESIS 6",
+      "link": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+      "url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489605+00:00"
+    },
+    {
+      "id": "07ed82e96e19f804e0f419f948f4374a2ecccea9074ba633c2f2fd15a2d4d692",
+      "fingerprint": "07ed82e96e19f804e0f419f948f4374a2ecccea9074ba633c2f2fd15a2d4d692",
+      "name": "NOC Zero: Learn. Build. Fix.",
+      "title": "NOC Zero: Learn. Build. Fix.",
+      "link": "https://unstop.com/hackathons/noc-zero-learn-build-fix-iit-madras-1836653",
+      "url": "https://unstop.com/hackathons/noc-zero-learn-build-fix-iit-madras-1836653",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489622+00:00"
+    },
+    {
+      "id": "92892b0d6d41b4c3d95e8fc6296a0ef36b99511e6c48fd99eaaa1ea006873f50",
+      "fingerprint": "92892b0d6d41b4c3d95e8fc6296a0ef36b99511e6c48fd99eaaa1ea006873f50",
+      "name": "Smart Mobility Innovation Challenge 2026",
+      "title": "Smart Mobility Innovation Challenge 2026",
+      "link": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+      "url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489641+00:00"
+    },
+    {
+      "id": "b4c772ce2a048fc147611d5deb3ab95f2ff001913382ac08dfe8915e9006aa69",
+      "fingerprint": "b4c772ce2a048fc147611d5deb3ab95f2ff001913382ac08dfe8915e9006aa69",
+      "name": "Webverse 2026",
+      "title": "Webverse 2026",
+      "link": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+      "url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489658+00:00"
+    },
+    {
+      "id": "1c2ec5870b1626c731d77ba208faeb7c22f0bb2b9eadb53a5f38186578da716f",
+      "fingerprint": "1c2ec5870b1626c731d77ba208faeb7c22f0bb2b9eadb53a5f38186578da716f",
+      "name": "Genisys",
+      "title": "Genisys",
+      "link": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+      "url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489675+00:00"
+    },
+    {
+      "id": "2b87e1946d38eeb53496ae58ea7db2c0714fde26d2e188c710625ccc225fd9e8",
+      "fingerprint": "2b87e1946d38eeb53496ae58ea7db2c0714fde26d2e188c710625ccc225fd9e8",
+      "name": "The Algo of Delhi 2026 – National Hackathon by Al Glory Thm",
+      "title": "The Algo of Delhi 2026 – National Hackathon by Al Glory Thm",
+      "link": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243",
+      "url": "https://unstop.com/hackathons/the-algo-of-delhi-2026-national-hackathon-by-al-glory-thm-alglorythm-1817243",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489696+00:00"
+    },
+    {
+      "id": "dc0608c522bf9beba214fda99977d372f94b58721ff95573429e3f9761560b08",
+      "fingerprint": "dc0608c522bf9beba214fda99977d372f94b58721ff95573429e3f9761560b08",
+      "name": "DATAXSCAPE 2.0",
+      "title": "DATAXSCAPE 2.0",
+      "link": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
+      "url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-01T00:00:00",
+      "updated_at": "2026-12-02T01:02:44.489713+00:00"
+    },
+    {
       "id": "4abc3b427f7d2fae44938cc40562c2881802a0347d6de8402a542a2c79f8181c",
       "fingerprint": "4abc3b427f7d2fae44938cc40562c2881802a0347d6de8402a542a2c79f8181c",
       "name": "Google Cloud Rapid Agent Hackathon",
@@ -6837,6 +7036,54 @@
       "benefits": [],
       "created_at": "2026-11-12T14:30:32.680738+00:00",
       "updated_at": "2026-11-30T18:08:13.705973+00:00"
+    },
+    {
+      "id": "214cecbfbf2a16fe4a1488c5409bbe74cd89c6d016e4f564eabe5d607a2fd178",
+      "fingerprint": "214cecbfbf2a16fe4a1488c5409bbe74cd89c6d016e4f564eabe5d607a2fd178",
+      "name": "Founders' House Kolkata",
+      "title": "Founders' House Kolkata",
+      "link": "https://founders-house-kolkata.devfolio.co",
+      "url": "https://founders-house-kolkata.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-11-30T18:29:00+00:00",
+      "reg_starts_at": "2026-11-08T18:30:00+00:00",
+      "reg_ends_at": "2026-11-30T18:29:00+00:00",
+      "starts_at": "2026-11-08T18:30:00+00:00",
+      "ends_at": "2026-11-30T18:29:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 631 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-11-09T14:58:43.523812+00:00",
+      "updated_at": "2026-11-30T18:08:15.199425+00:00"
+    },
+    {
+      "id": "84e36c7270ee4e50ca3c7570c215a00778987f7f4b53833c6aacad3f93733a9c",
+      "fingerprint": "84e36c7270ee4e50ca3c7570c215a00778987f7f4b53833c6aacad3f93733a9c",
+      "name": "Health Hackathon 3.0",
+      "title": "Health Hackathon 3.0",
+      "link": "https://health-hackathon.devfolio.co",
+      "url": "https://health-hackathon.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-11-30T18:29:00+00:00",
+      "reg_starts_at": "2026-10-29T18:30:00+00:00",
+      "reg_ends_at": "2026-11-30T18:29:00+00:00",
+      "starts_at": "2027-01-28T03:30:00+00:00",
+      "ends_at": "2027-01-29T10:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 272 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-11-09T14:58:43.524431+00:00",
+      "updated_at": "2026-11-30T18:08:15.199692+00:00"
     }
   ]
 }
