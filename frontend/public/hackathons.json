@@ -1,22 +1,22 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generated_at": "2026-12-12T21:27:19.872004+00:00",
-    "total_count": 399,
-    "active_count": 23,
-    "open_count": 22,
+    "generated_at": "2026-12-13T20:48:10.992713+00:00",
+    "total_count": 404,
+    "active_count": 22,
+    "open_count": 21,
     "upcoming_count": 1,
-    "ended_count": 63,
-    "unknown_count": 313,
+    "ended_count": 65,
+    "unknown_count": 317,
     "sources": {
-      "Devpost": 40,
       "Devfolio": 46,
-      "Unstop": 313
+      "Devpost": 41,
+      "Unstop": 317
     },
     "formats": {
-      "Online": 59,
-      "In-Person": 183,
-      "Hybrid": 156,
+      "Online": 60,
+      "In-Person": 184,
+      "Hybrid": 159,
       "Unknown": 1
     },
     "benefits_count": 0,
@@ -44,56 +44,6 @@
     ]
   },
   "hackathons": [
-    {
-      "id": "ece3eb39cc6438fed2935be6dff71e078357da52a53bc01e064b2bb741de4daa",
-      "fingerprint": "ece3eb39cc6438fed2935be6dff71e078357da52a53bc01e064b2bb741de4daa",
-      "name": "UGREEN Hackathon 2026 on AI NAS",
-      "title": "UGREEN Hackathon 2026 on AI NAS",
-      "link": "https://ugreenhackathon.devpost.com",
-      "url": "https://ugreenhackathon.devpost.com",
-      "source": "Devpost",
-      "deadline": "2026-12-13T00:00:00",
-      "reg_starts_at": "2026-10-22T00:00:00",
-      "reg_ends_at": "2026-12-13T00:00:00",
-      "starts_at": "",
-      "ends_at": "",
-      "description": "UGREEN",
-      "tags": [
-        "lifehacks",
-        "machine learning/ai",
-        "productivity"
-      ],
-      "prize": "$<span data-currency-value>46,000</span>",
-      "location": "Online",
-      "status": "open",
-      "benefits": [],
-      "created_at": "2026-10-28T11:59:14.523273+00:00",
-      "updated_at": "2026-12-12T21:27:15.241834+00:00"
-    },
-    {
-      "id": "b73e6517dbfeef660fe2be0ca9d13bcca23e33e4418fd5630b347c9004b75ab9",
-      "fingerprint": "b73e6517dbfeef660fe2be0ca9d13bcca23e33e4418fd5630b347c9004b75ab9",
-      "name": "HackNorth: Polar Edition",
-      "title": "HackNorth: Polar Edition",
-      "link": "https://hacknorth.devfolio.co",
-      "url": "https://hacknorth.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-12-13T18:29:00+00:00",
-      "reg_starts_at": "2026-12-07T18:30:00+00:00",
-      "reg_ends_at": "2026-12-13T18:29:00+00:00",
-      "starts_at": "2026-12-17T03:30:00+00:00",
-      "ends_at": "2026-12-18T07:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 718 participants",
-      "tags": [
-        "no restrictions"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "open",
-      "benefits": [],
-      "created_at": "2026-12-08T17:34:01.006404+00:00",
-      "updated_at": "2026-12-12T21:27:16.265869+00:00"
-    },
     {
       "id": "2472cf0fe6588d1dec52d8bbcdea4969200370afb95b254535fb1ada40ace52e",
       "fingerprint": "2472cf0fe6588d1dec52d8bbcdea4969200370afb95b254535fb1ada40ace52e",
@@ -166,7 +116,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-03T13:29:20.774862+00:00",
-      "updated_at": "2026-12-12T21:27:15.240967+00:00"
+      "updated_at": "2026-12-13T20:47:53.683708+00:00"
     },
     {
       "id": "4f8f68c89faaa9bcb36413956a33d9663d133c212aa1ca482e36d57be30221f1",
@@ -218,7 +168,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-03T13:29:20.775053+00:00",
-      "updated_at": "2026-12-12T21:27:15.242102+00:00"
+      "updated_at": "2026-12-13T20:47:53.684301+00:00"
     },
     {
       "id": "cb77c2c325c20344b67fb15fff49972a0f2b1de2941956a37ad473de0b66a95f",
@@ -244,7 +194,33 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-30T11:59:49.632327+00:00",
-      "updated_at": "2026-12-12T21:27:15.240208+00:00"
+      "updated_at": "2026-12-13T20:47:53.683136+00:00"
+    },
+    {
+      "id": "75c0772726348b3f743b50cee8772075848754f60691950d8b8b0f7976e8c89e",
+      "fingerprint": "75c0772726348b3f743b50cee8772075848754f60691950d8b8b0f7976e8c89e",
+      "name": "SLAY HACKS",
+      "title": "SLAY HACKS",
+      "link": "https://slayy-hacks.devpost.com",
+      "url": "https://slayy-hacks.devpost.com",
+      "source": "Devpost",
+      "deadline": "2026-12-25T00:00:00",
+      "reg_starts_at": "2026-11-07T00:00:00",
+      "reg_ends_at": "2026-12-25T00:00:00",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "cite & slayy",
+      "tags": [
+        "beginner friendly",
+        "machine learning/ai",
+        "open ended"
+      ],
+      "prize": "$<span data-currency-value>4,500</span>",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-13T20:47:53.684856+00:00",
+      "updated_at": "2026-12-13T20:47:53.684856+00:00"
     },
     {
       "id": "7123095a18cf4e384a986a42cf69210c5732bd714af9fa28df6f19eee714edcc",
@@ -270,7 +246,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-12T21:27:15.242619+00:00",
-      "updated_at": "2026-12-12T21:27:15.242619+00:00"
+      "updated_at": "2026-12-13T20:47:53.684675+00:00"
     },
     {
       "id": "a3b585f2c17176e89d5a33df0a7a7136477999b9c64e24313b9b12e2d303b31b",
@@ -490,7 +466,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-15T13:19:43.632738+00:00",
-      "updated_at": "2026-12-12T21:27:15.240695+00:00"
+      "updated_at": "2026-12-13T20:47:53.683500+00:00"
     },
     {
       "id": "6c9e494e6f6bf54ef3d509dfb18ff9d62e59863d3e432af828e35310b02e265d",
@@ -516,7 +492,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-20T14:47:24.863890+00:00",
-      "updated_at": "2026-12-12T21:27:15.241569+00:00"
+      "updated_at": "2026-12-13T20:47:53.684113+00:00"
     },
     {
       "id": "6c52ebb88ad663cfce6e87bc2b840cd0b697f70cc1b2a4b3955b14f3baed5ad7",
@@ -568,7 +544,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-05T15:04:15.598296+00:00",
-      "updated_at": "2026-12-12T21:27:15.241252+00:00"
+      "updated_at": "2026-12-13T20:47:53.683901+00:00"
     },
     {
       "id": "61ecb48493f78596ff0621cbce98dbf4587edbe73f61eed77d9d8c000e9ae991",
@@ -594,7 +570,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-09T19:51:48.216771+00:00",
-      "updated_at": "2026-12-12T21:27:15.242371+00:00"
+      "updated_at": "2026-12-13T20:47:53.684495+00:00"
     },
     {
       "id": "9b25338d4ed5c0ebbbfae5482273f97a067fb33a8bc54c5206b6a1eabc692d5b",
@@ -3698,7 +3674,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-11-03T00:00:00",
-      "updated_at": "2026-12-12T21:27:19.794886+00:00"
+      "updated_at": "2026-12-13T20:48:10.958848+00:00"
     },
     {
       "id": "f2a79969e9be0aa809ce33c925efb6e493c035e183e0b33165a11cfaede2b32d",
@@ -7328,7 +7304,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-12-11T00:00:00",
-      "updated_at": "2026-12-12T21:27:19.794957+00:00"
+      "updated_at": "2026-12-13T20:48:10.958783+00:00"
     },
     {
       "id": "8638fd7c369ed85fc5224086e2f16f07bc7d15bb7ed0c3e30d35b4ed9325b0de",
@@ -7372,7 +7348,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-12-11T00:00:00",
-      "updated_at": "2026-12-12T21:27:19.794990+00:00"
+      "updated_at": "2026-12-13T20:48:10.958801+00:00"
     },
     {
       "id": "36d0360b7b5935fab08c8e2727d8e0414cbbf62f669edbb530b10f1f0303e1ed",
@@ -7438,7 +7414,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-12-12T00:00:00",
-      "updated_at": "2026-12-12T21:27:19.794736+00:00"
+      "updated_at": "2026-12-13T20:48:10.958816+00:00"
     },
     {
       "id": "5dfc29001293a8472a7c77b9f1e9ebad97618b798512f7330c3c8c7d09f58fb5",
@@ -7460,7 +7436,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-12-12T00:00:00",
-      "updated_at": "2026-12-12T21:27:19.794840+00:00"
+      "updated_at": "2026-12-13T20:48:10.958832+00:00"
     },
     {
       "id": "cbd6aec8877870d99141c0374d4395d5485ce8d7abf12715e452d311ecfb7854",
@@ -7482,7 +7458,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-12-12T00:00:00",
-      "updated_at": "2026-12-12T21:27:19.794924+00:00"
+      "updated_at": "2026-12-13T20:48:10.958863+00:00"
     },
     {
       "id": "8b3c763e3bca5881d1178bd16297fc64693b9d7551e7cb0b6954e2dd5ec3b421",
@@ -7505,6 +7481,94 @@
       "benefits": [],
       "created_at": "2026-12-11T00:00:00",
       "updated_at": "2026-12-12T21:27:19.795024+00:00"
+    },
+    {
+      "id": "9b5fdd6764e960b0d786803c4f27f865f2b095d02d359626ae2ea8afd4baaffc",
+      "fingerprint": "9b5fdd6764e960b0d786803c4f27f865f2b095d02d359626ae2ea8afd4baaffc",
+      "name": "Hacktron 2026",
+      "title": "Hacktron 2026",
+      "link": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
+      "url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-13T00:00:00",
+      "updated_at": "2026-12-13T20:48:10.958645+00:00"
+    },
+    {
+      "id": "2a3c7c8e6869c3ee2a56ac068a47cb13c95d73327b582f81eb1879d9b5be38d5",
+      "fingerprint": "2a3c7c8e6869c3ee2a56ac068a47cb13c95d73327b582f81eb1879d9b5be38d5",
+      "name": "ACM CodeNite 2027",
+      "title": "ACM CodeNite 2027",
+      "link": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+      "url": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-13T00:00:00",
+      "updated_at": "2026-12-13T20:48:10.958724+00:00"
+    },
+    {
+      "id": "43aded442b2e2436dbc56c08299fc788cc865159b7c7fc9eebcdfc9b807a46d8",
+      "fingerprint": "43aded442b2e2436dbc56c08299fc788cc865159b7c7fc9eebcdfc9b807a46d8",
+      "name": "Hack On-Line",
+      "title": "Hack On-Line",
+      "link": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
+      "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-13T00:00:00",
+      "updated_at": "2026-12-13T20:48:10.958748+00:00"
+    },
+    {
+      "id": "9082b7713d8f08804ad7a060c416d3b88b9f9fd9a1f7b093e37efe2c9a5253ae",
+      "fingerprint": "9082b7713d8f08804ad7a060c416d3b88b9f9fd9a1f7b093e37efe2c9a5253ae",
+      "name": "ASIA Hackathon",
+      "title": "ASIA Hackathon",
+      "link": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+      "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-13T00:00:00",
+      "updated_at": "2026-12-13T20:48:10.958767+00:00"
     },
     {
       "id": "4abc3b427f7d2fae44938cc40562c2881802a0347d6de8402a542a2c79f8181c",
@@ -9049,6 +9113,56 @@
       "benefits": [],
       "created_at": "2026-10-22T11:00:23.559297+00:00",
       "updated_at": "2026-12-10T21:51:33.525514+00:00"
+    },
+    {
+      "id": "ece3eb39cc6438fed2935be6dff71e078357da52a53bc01e064b2bb741de4daa",
+      "fingerprint": "ece3eb39cc6438fed2935be6dff71e078357da52a53bc01e064b2bb741de4daa",
+      "name": "UGREEN Hackathon 2026 on AI NAS",
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "link": "https://ugreenhackathon.devpost.com",
+      "url": "https://ugreenhackathon.devpost.com",
+      "source": "Devpost",
+      "deadline": "2026-12-13T00:00:00",
+      "reg_starts_at": "2026-10-22T00:00:00",
+      "reg_ends_at": "2026-12-13T00:00:00",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "UGREEN",
+      "tags": [
+        "lifehacks",
+        "machine learning/ai",
+        "productivity"
+      ],
+      "prize": "$<span data-currency-value>46,000</span>",
+      "location": "Online",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-10-28T11:59:14.523273+00:00",
+      "updated_at": "2026-12-12T21:27:15.241834+00:00"
+    },
+    {
+      "id": "b73e6517dbfeef660fe2be0ca9d13bcca23e33e4418fd5630b347c9004b75ab9",
+      "fingerprint": "b73e6517dbfeef660fe2be0ca9d13bcca23e33e4418fd5630b347c9004b75ab9",
+      "name": "HackNorth: Polar Edition",
+      "title": "HackNorth: Polar Edition",
+      "link": "https://hacknorth.devfolio.co",
+      "url": "https://hacknorth.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-12-13T18:29:00+00:00",
+      "reg_starts_at": "2026-12-07T18:30:00+00:00",
+      "reg_ends_at": "2026-12-13T18:29:00+00:00",
+      "starts_at": "2026-12-17T03:30:00+00:00",
+      "ends_at": "2026-12-18T07:00:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 718 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-12-08T17:34:01.006404+00:00",
+      "updated_at": "2026-12-12T21:27:16.265869+00:00"
     }
   ]
 }
