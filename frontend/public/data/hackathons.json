@@ -1,22 +1,22 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generated_at": "2026-12-22T13:21:35.079624+00:00",
-    "total_count": 491,
-    "active_count": 23,
-    "open_count": 22,
+    "generated_at": "2026-12-23T12:59:54.447027+00:00",
+    "total_count": 502,
+    "active_count": 24,
+    "open_count": 23,
     "upcoming_count": 1,
     "ended_count": 71,
-    "unknown_count": 397,
+    "unknown_count": 407,
     "sources": {
       "Devfolio": 51,
-      "Devpost": 43,
-      "Unstop": 397
+      "Devpost": 44,
+      "Unstop": 407
     },
     "formats": {
-      "Online": 65,
-      "In-Person": 221,
-      "Hybrid": 204,
+      "Online": 66,
+      "In-Person": 223,
+      "Hybrid": 212,
       "Unknown": 1
     },
     "benefits_count": 0,
@@ -57,7 +57,7 @@
       "reg_ends_at": "2026-12-23T16:59:00+00:00",
       "starts_at": "2026-12-26T01:00:00+00:00",
       "ends_at": "2026-12-27T01:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 510 participants",
+      "description": "Devfolio Hackathon (In-Person) • 540 participants",
       "tags": [
         "ai",
         "blockchain",
@@ -68,7 +68,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-11T13:26:09.974425+00:00",
-      "updated_at": "2026-12-22T13:21:30.424524+00:00"
+      "updated_at": "2026-12-23T12:59:47.348291+00:00"
     },
     {
       "id": "75c0772726348b3f743b50cee8772075848754f60691950d8b8b0f7976e8c89e",
@@ -94,7 +94,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-13T20:47:53.684856+00:00",
-      "updated_at": "2026-12-22T13:21:29.086344+00:00"
+      "updated_at": "2026-12-23T12:59:45.937820+00:00"
     },
     {
       "id": "7123095a18cf4e384a986a42cf69210c5732bd714af9fa28df6f19eee714edcc",
@@ -120,7 +120,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-12T21:27:15.242619+00:00",
-      "updated_at": "2026-12-22T13:21:29.086159+00:00"
+      "updated_at": "2026-12-23T12:59:45.937567+00:00"
     },
     {
       "id": "ffd5bd5b31f7eb8f231624c8e6e430797cc2709c12e7b63b05a5541cc59a7698",
@@ -146,7 +146,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-21T14:00:25.746369+00:00",
-      "updated_at": "2026-12-22T13:21:29.085954+00:00"
+      "updated_at": "2026-12-23T12:59:45.937293+00:00"
     },
     {
       "id": "a3b585f2c17176e89d5a33df0a7a7136477999b9c64e24313b9b12e2d303b31b",
@@ -161,7 +161,7 @@
       "reg_ends_at": "2026-12-28T18:29:00+00:00",
       "starts_at": "2027-02-05T02:30:00+00:00",
       "ends_at": "2027-02-06T14:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1686 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1780 participants",
       "tags": [
         "no restrictions"
       ],
@@ -170,7 +170,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-31T11:34:39.825815+00:00",
-      "updated_at": "2026-12-22T13:21:30.424831+00:00"
+      "updated_at": "2026-12-23T12:59:47.348709+00:00"
     },
     {
       "id": "186f24a55fd14a62f5146ec44f9351c67366e27e7d478fcde57898eb8f9e5b40",
@@ -209,7 +209,7 @@
       "reg_ends_at": "2026-12-30T03:30:00+00:00",
       "starts_at": "2026-12-30T03:30:00+00:00",
       "ends_at": "2026-12-31T15:30:00+00:00",
-      "description": "Devfolio Hackathon (Online) • 96 participants",
+      "description": "Devfolio Hackathon (Online) • 141 participants",
       "tags": [
         "no restrictions"
       ],
@@ -218,7 +218,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-20T11:30:10.690450+00:00",
-      "updated_at": "2026-12-22T13:21:30.425109+00:00"
+      "updated_at": "2026-12-23T12:59:47.349048+00:00"
     },
     {
       "id": "179e4ea600162dbf4a1f0f065dec56a2188aefa47de550b3cae1069a38d24356",
@@ -233,7 +233,7 @@
       "reg_ends_at": "2026-12-30T18:29:00+00:00",
       "starts_at": "2027-01-29T04:30:00+00:00",
       "ends_at": "2027-01-30T04:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1685 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1799 participants",
       "tags": [
         "no restrictions"
       ],
@@ -242,7 +242,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-07T12:18:48.213259+00:00",
-      "updated_at": "2026-12-22T13:21:30.425363+00:00"
+      "updated_at": "2026-12-23T12:59:47.349370+00:00"
     },
     {
       "id": "7b2963fbd7e4367093cc5125809c3a5e196690f2c92f732d03e0ede41b78daf6",
@@ -257,7 +257,7 @@
       "reg_ends_at": "2026-12-30T18:30:00+00:00",
       "starts_at": "2027-01-09T18:30:00+00:00",
       "ends_at": "2027-01-19T18:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1200 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1289 participants",
       "tags": [
         "no restrictions"
       ],
@@ -266,7 +266,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-07T18:12:56.991671+00:00",
-      "updated_at": "2026-12-22T13:21:30.425606+00:00"
+      "updated_at": "2026-12-23T12:59:47.349710+00:00"
     },
     {
       "id": "510f40fbb141a621d9c3c4558d5bf0ae395e3f5336703ef764b02e9b56428d9b",
@@ -281,7 +281,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-24T03:30:00+00:00",
       "ends_at": "2027-01-24T11:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 532 participants",
+      "description": "Devfolio Hackathon (In-Person) • 545 participants",
       "tags": [
         "no restrictions"
       ],
@@ -290,7 +290,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-01T12:31:26.451085+00:00",
-      "updated_at": "2026-12-22T13:21:30.425841+00:00"
+      "updated_at": "2026-12-23T12:59:47.351000+00:00"
     },
     {
       "id": "bbae09226b2144b4099ad75ed6d26690b874c6428490de2093dd9551089a4bf4",
@@ -305,7 +305,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-22T12:30:00+00:00",
       "ends_at": "2027-01-24T00:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1106 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1119 participants",
       "tags": [
         "no restrictions"
       ],
@@ -314,7 +314,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-29T12:08:51.916834+00:00",
-      "updated_at": "2026-12-22T13:21:30.426343+00:00"
+      "updated_at": "2026-12-23T12:59:47.350351+00:00"
     },
     {
       "id": "453cc1864e98104e5ffce5f3a75b3268223bbcd1b4adaab0ec0e77cf70294d77",
@@ -329,7 +329,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-16T03:30:00+00:00",
       "ends_at": "2027-01-17T09:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1086 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1099 participants",
       "tags": [
         "no restrictions"
       ],
@@ -338,7 +338,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-09T19:51:48.619850+00:00",
-      "updated_at": "2026-12-22T13:21:30.426097+00:00"
+      "updated_at": "2026-12-23T12:59:47.350032+00:00"
     },
     {
       "id": "31faed5030b5f1c92bbbf10f6975a96e20868093bbf436620ddf9621e18607ab",
@@ -353,7 +353,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-15T03:30:00+00:00",
       "ends_at": "2027-01-16T09:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 749 participants",
+      "description": "Devfolio Hackathon (In-Person) • 781 participants",
       "tags": [
         "ai",
         "hardware",
@@ -364,7 +364,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-10T21:51:33.527694+00:00",
-      "updated_at": "2026-12-22T13:21:30.426580+00:00"
+      "updated_at": "2026-12-23T12:59:47.350692+00:00"
     },
     {
       "id": "b33498f3a293db4aee53935ca3d723b18daa407d7408d836024ac213e6393367",
@@ -403,7 +403,7 @@
       "reg_ends_at": "2027-01-03T18:29:00+00:00",
       "starts_at": "2027-01-06T03:00:00+00:00",
       "ends_at": "2027-01-07T10:15:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 36 participants",
+      "description": "Devfolio Hackathon (In-Person) • 54 participants",
       "tags": [
         "no restrictions"
       ],
@@ -412,7 +412,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-17T12:15:33.999248+00:00",
-      "updated_at": "2026-12-22T13:21:30.426819+00:00"
+      "updated_at": "2026-12-23T12:59:47.351303+00:00"
     },
     {
       "id": "9525d29c48fbb68205a946005255f0683113e468ad641f017ad2ea50c5cd5769",
@@ -462,7 +462,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-15T13:19:43.632738+00:00",
-      "updated_at": "2026-12-22T13:21:29.084906+00:00"
+      "updated_at": "2026-12-23T12:59:45.935692+00:00"
     },
     {
       "id": "6c9e494e6f6bf54ef3d509dfb18ff9d62e59863d3e432af828e35310b02e265d",
@@ -488,7 +488,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-20T14:47:24.863890+00:00",
-      "updated_at": "2026-12-22T13:21:29.085372+00:00"
+      "updated_at": "2026-12-23T12:59:45.936509+00:00"
     },
     {
       "id": "6c52ebb88ad663cfce6e87bc2b840cd0b697f70cc1b2a4b3955b14f3baed5ad7",
@@ -540,7 +540,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-20T11:30:09.405864+00:00",
-      "updated_at": "2026-12-22T13:21:29.085572+00:00"
+      "updated_at": "2026-12-23T12:59:45.936774+00:00"
     },
     {
       "id": "2cdeb29ce13116c8230fecf5ab552f9105f43d8b19a75d4932a19eb11e444b6a",
@@ -566,7 +566,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-05T15:04:15.598296+00:00",
-      "updated_at": "2026-12-22T13:21:29.085157+00:00"
+      "updated_at": "2026-12-23T12:59:45.936190+00:00"
     },
     {
       "id": "61ecb48493f78596ff0621cbce98dbf4587edbe73f61eed77d9d8c000e9ae991",
@@ -587,12 +587,38 @@
         "machine learning/ai",
         "web"
       ],
-      "prize": "$<span data-currency-value>65,000</span>",
+      "prize": "$<span data-currency-value>66,000</span>",
       "location": "Online",
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-09T19:51:48.216771+00:00",
-      "updated_at": "2026-12-22T13:21:29.085766+00:00"
+      "updated_at": "2026-12-23T12:59:45.937034+00:00"
+    },
+    {
+      "id": "29eabaeebade826782533a685b579fb0e1a1b7b6aff9593d3f5d06bde17dbe44",
+      "fingerprint": "29eabaeebade826782533a685b579fb0e1a1b7b6aff9593d3f5d06bde17dbe44",
+      "name": "Nebius AI Builder Hackathon",
+      "title": "Nebius AI Builder Hackathon",
+      "link": "https://nebiusaibuilderhackathon.devpost.com",
+      "url": "https://nebiusaibuilderhackathon.devpost.com",
+      "source": "Devpost",
+      "deadline": "2027-03-11T00:00:00",
+      "reg_starts_at": "2026-12-18T00:00:00",
+      "reg_ends_at": "2027-03-11T00:00:00",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "nebius",
+      "tags": [
+        "beginner friendly",
+        "machine learning/ai",
+        "robotic process automation"
+      ],
+      "prize": "$<span data-currency-value>50,000</span>",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-23T12:59:45.938061+00:00",
+      "updated_at": "2026-12-23T12:59:45.938061+00:00"
     },
     {
       "id": "9b25338d4ed5c0ebbbfae5482273f97a067fb33a8bc54c5206b6a1eabc692d5b",
@@ -9351,6 +9377,226 @@
       "benefits": [],
       "created_at": "2026-12-21T00:00:00",
       "updated_at": "2026-12-22T13:21:35.020237+00:00"
+    },
+    {
+      "id": "54e8431a742647ed1928a51003a08bfaa1627dbe7de99a6b20e998ada4df142e",
+      "fingerprint": "54e8431a742647ed1928a51003a08bfaa1627dbe7de99a6b20e998ada4df142e",
+      "name": "India AI Fest 2027 | AI Hackathon",
+      "title": "India AI Fest 2027 | AI Hackathon",
+      "link": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+      "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.456817+00:00"
+    },
+    {
+      "id": "34765b2b420522c68b5e9fd44d9c159ed4e657e4b62ea2ec26973ef2e5c9eb6b",
+      "fingerprint": "34765b2b420522c68b5e9fd44d9c159ed4e657e4b62ea2ec26973ef2e5c9eb6b",
+      "name": "DV Python Debugging Test",
+      "title": "DV Python Debugging Test",
+      "link": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.456901+00:00"
+    },
+    {
+      "id": "ba399faf73e3b30b919cdad801beb15bdbb2880a9db895e5b5d81474e1e1f092",
+      "fingerprint": "ba399faf73e3b30b919cdad801beb15bdbb2880a9db895e5b5d81474e1e1f092",
+      "name": "DataQuest 2027",
+      "title": "DataQuest 2027",
+      "link": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+      "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.456932+00:00"
+    },
+    {
+      "id": "08e2e74cf77d1b88a400d97898b2df1ed4cf783f1be8e79aa69db8ed824d7eac",
+      "fingerprint": "08e2e74cf77d1b88a400d97898b2df1ed4cf783f1be8e79aa69db8ed824d7eac",
+      "name": "Alice, Bob, Go!",
+      "title": "Alice, Bob, Go!",
+      "link": "https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946",
+      "url": "https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.456958+00:00"
+    },
+    {
+      "id": "6e3314215aaf5526e448072e71f45108607cb660f271c754450fa47ac2bd02d7",
+      "fingerprint": "6e3314215aaf5526e448072e71f45108607cb660f271c754450fa47ac2bd02d7",
+      "name": "LNMHacks 9.0: CTF 4.O",
+      "title": "LNMHacks 9.0: CTF 4.O",
+      "link": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
+      "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.456979+00:00"
+    },
+    {
+      "id": "628fcbbb9289c1ffbcbf5f5f03cc5eae64c620af42f5c0d0939abf39aeba79fd",
+      "fingerprint": "628fcbbb9289c1ffbcbf5f5f03cc5eae64c620af42f5c0d0939abf39aeba79fd",
+      "name": "Coding Cascade",
+      "title": "Coding Cascade",
+      "link": "https://unstop.com/hackathons/coding-cascade-lnm-institute-of-information-technology-lnmiit-jaipur-1883942",
+      "url": "https://unstop.com/hackathons/coding-cascade-lnm-institute-of-information-technology-lnmiit-jaipur-1883942",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.457005+00:00"
+    },
+    {
+      "id": "253f476119f0438d7e7b4f9dfaf27f266b68cdf22420a43b77f75f6180e9ff55",
+      "fingerprint": "253f476119f0438d7e7b4f9dfaf27f266b68cdf22420a43b77f75f6180e9ff55",
+      "name": "LNMHacks 9.0: Hackathon",
+      "title": "LNMHacks 9.0: Hackathon",
+      "link": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
+      "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.457027+00:00"
+    },
+    {
+      "id": "ba62d37e2ef71933be947970cec4e525db6de7d341952ebf637fef363ed3c9d4",
+      "fingerprint": "ba62d37e2ef71933be947970cec4e525db6de7d341952ebf637fef363ed3c9d4",
+      "name": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+      "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+      "link": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.457048+00:00"
+    },
+    {
+      "id": "af89c62e31f53a60f22ae6314ab026f88d5dbcd67a809f3aca756b39f73e2a0e",
+      "fingerprint": "af89c62e31f53a60f22ae6314ab026f88d5dbcd67a809f3aca756b39f73e2a0e",
+      "name": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
+      "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
+      "link": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.457070+00:00"
+    },
+    {
+      "id": "76a3c3a7052db51a21a4b542480ac0034659a406fa39288f40557b2b1fe69fa6",
+      "fingerprint": "76a3c3a7052db51a21a4b542480ac0034659a406fa39288f40557b2b1fe69fa6",
+      "name": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
+      "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
+      "link": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
+      "source": "Unstop",
+      "deadline": "Unknown",
+      "reg_starts_at": "",
+      "reg_ends_at": "",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "",
+      "tags": [],
+      "prize": "Unknown",
+      "location": "Hybrid",
+      "status": "unknown",
+      "benefits": [],
+      "created_at": "2026-12-23T00:00:00",
+      "updated_at": "2026-12-23T12:59:52.457090+00:00"
     },
     {
       "id": "4abc3b427f7d2fae44938cc40562c2881802a0347d6de8402a542a2c79f8181c",
