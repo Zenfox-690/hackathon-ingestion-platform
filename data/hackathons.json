@@ -1,21 +1,21 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generated_at": "2026-12-25T12:57:28.067392+00:00",
-    "total_count": 503,
-    "active_count": 22,
-    "open_count": 21,
+    "generated_at": "2026-12-26T12:17:49.615424+00:00",
+    "total_count": 505,
+    "active_count": 24,
+    "open_count": 23,
     "upcoming_count": 1,
     "ended_count": 73,
     "unknown_count": 408,
     "sources": {
-      "Devpost": 44,
-      "Devfolio": 51,
+      "Devfolio": 52,
+      "Devpost": 45,
       "Unstop": 408
     },
     "formats": {
-      "Online": 66,
-      "In-Person": 223,
+      "Online": 67,
+      "In-Person": 224,
       "Hybrid": 212,
       "Unknown": 2
     },
@@ -45,30 +45,54 @@
   },
   "hackathons": [
     {
-      "id": "7123095a18cf4e384a986a42cf69210c5732bd714af9fa28df6f19eee714edcc",
-      "fingerprint": "7123095a18cf4e384a986a42cf69210c5732bd714af9fa28df6f19eee714edcc",
-      "name": "GenHacks",
-      "title": "GenHacks",
-      "link": "https://genhacks-open.devpost.com",
-      "url": "https://genhacks-open.devpost.com",
-      "source": "Devpost",
-      "deadline": "2026-12-26T00:00:00",
-      "reg_starts_at": "2026-11-01T00:00:00",
-      "reg_ends_at": "2026-12-26T00:00:00",
-      "starts_at": "",
-      "ends_at": "",
-      "description": "Shail & Sharaf",
+      "id": "4f8f68c89faaa9bcb36413956a33d9663d133c212aa1ca482e36d57be30221f1",
+      "fingerprint": "4f8f68c89faaa9bcb36413956a33d9663d133c212aa1ca482e36d57be30221f1",
+      "name": "ETHChiangmai & Longevity Hackathon 2026",
+      "title": "ETHChiangmai & Longevity Hackathon 2026",
+      "link": "https://chiangmai.devfolio.co",
+      "url": "https://chiangmai.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-12-26T12:30:00+00:00",
+      "reg_starts_at": "2026-11-11T13:00:00+00:00",
+      "reg_ends_at": "2026-12-26T12:30:00+00:00",
+      "starts_at": "2026-12-26T01:00:00+00:00",
+      "ends_at": "2026-12-27T01:00:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 553 participants",
       "tags": [
-        "beginner friendly",
-        "iot",
-        "machine learning/ai"
+        "ai",
+        "blockchain",
+        "healthtech"
       ],
-      "prize": "$CAD <span data-currency-value>1,050</span>",
-      "location": "Online",
+      "prize": "Unknown",
+      "location": "In-Person",
       "status": "open",
       "benefits": [],
-      "created_at": "2026-12-12T21:27:15.242619+00:00",
-      "updated_at": "2026-12-25T12:57:25.181176+00:00"
+      "created_at": "2026-11-11T13:26:09.974425+00:00",
+      "updated_at": "2026-12-26T12:17:48.306750+00:00"
+    },
+    {
+      "id": "65e3c252b3495527032485268c0c31e690227dd1f314193b3a0a2debe1bd6537",
+      "fingerprint": "65e3c252b3495527032485268c0c31e690227dd1f314193b3a0a2debe1bd6537",
+      "name": "Texus 2027",
+      "title": "Texus 2027",
+      "link": "https://texus27.devfolio.co",
+      "url": "https://texus27.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-12-26T18:30:00+00:00",
+      "reg_starts_at": "2026-11-24T18:30:00+00:00",
+      "reg_ends_at": "2026-12-26T18:30:00+00:00",
+      "starts_at": "2026-12-26T19:45:00+00:00",
+      "ends_at": "2026-12-27T00:00:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 435 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-26T12:17:48.307062+00:00",
+      "updated_at": "2026-12-26T12:17:48.307062+00:00"
     },
     {
       "id": "ffd5bd5b31f7eb8f231624c8e6e430797cc2709c12e7b63b05a5541cc59a7698",
@@ -94,7 +118,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-21T14:00:25.746369+00:00",
-      "updated_at": "2026-12-25T12:57:25.180913+00:00"
+      "updated_at": "2026-12-26T12:17:47.969451+00:00"
     },
     {
       "id": "a3b585f2c17176e89d5a33df0a7a7136477999b9c64e24313b9b12e2d303b31b",
@@ -109,7 +133,7 @@
       "reg_ends_at": "2026-12-28T18:29:00+00:00",
       "starts_at": "2027-02-05T02:30:00+00:00",
       "ends_at": "2027-02-06T14:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1996 participants",
+      "description": "Devfolio Hackathon (In-Person) • 2183 participants",
       "tags": [
         "no restrictions"
       ],
@@ -118,7 +142,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-31T11:34:39.825815+00:00",
-      "updated_at": "2026-12-25T12:57:26.278245+00:00"
+      "updated_at": "2026-12-26T12:17:48.307322+00:00"
     },
     {
       "id": "186f24a55fd14a62f5146ec44f9351c67366e27e7d478fcde57898eb8f9e5b40",
@@ -157,7 +181,7 @@
       "reg_ends_at": "2026-12-30T03:30:00+00:00",
       "starts_at": "2026-12-30T03:30:00+00:00",
       "ends_at": "2026-12-31T15:30:00+00:00",
-      "description": "Devfolio Hackathon (Online) • 262 participants",
+      "description": "Devfolio Hackathon (Online) • 324 participants",
       "tags": [
         "no restrictions"
       ],
@@ -166,7 +190,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-20T11:30:10.690450+00:00",
-      "updated_at": "2026-12-25T12:57:26.278633+00:00"
+      "updated_at": "2026-12-26T12:17:48.307577+00:00"
     },
     {
       "id": "179e4ea600162dbf4a1f0f065dec56a2188aefa47de550b3cae1069a38d24356",
@@ -181,7 +205,7 @@
       "reg_ends_at": "2026-12-30T18:29:00+00:00",
       "starts_at": "2027-01-29T04:30:00+00:00",
       "ends_at": "2027-01-30T04:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 2063 participants",
+      "description": "Devfolio Hackathon (In-Person) • 2195 participants",
       "tags": [
         "no restrictions"
       ],
@@ -190,7 +214,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-07T12:18:48.213259+00:00",
-      "updated_at": "2026-12-25T12:57:26.278977+00:00"
+      "updated_at": "2026-12-26T12:17:48.307859+00:00"
     },
     {
       "id": "7b2963fbd7e4367093cc5125809c3a5e196690f2c92f732d03e0ede41b78daf6",
@@ -205,7 +229,7 @@
       "reg_ends_at": "2026-12-30T18:30:00+00:00",
       "starts_at": "2027-01-09T18:30:00+00:00",
       "ends_at": "2027-01-19T18:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1432 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1520 participants",
       "tags": [
         "no restrictions"
       ],
@@ -214,7 +238,33 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-07T18:12:56.991671+00:00",
-      "updated_at": "2026-12-25T12:57:26.279299+00:00"
+      "updated_at": "2026-12-26T12:17:48.308113+00:00"
+    },
+    {
+      "id": "390e9f05f4781641c091be8ef36267cf857db74708d192f322c30958e12a6030",
+      "fingerprint": "390e9f05f4781641c091be8ef36267cf857db74708d192f322c30958e12a6030",
+      "name": "Zyrelyx Global AI Hackathon",
+      "title": "Zyrelyx Global AI Hackathon",
+      "link": "https://zyrelyx-global-ai-hackathon.devpost.com",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com",
+      "source": "Devpost",
+      "deadline": "2026-12-31T00:00:00",
+      "reg_starts_at": "2026-12-01T00:00:00",
+      "reg_ends_at": "2026-12-31T00:00:00",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "Zyrelyx",
+      "tags": [
+        "machine learning/ai",
+        "open ended",
+        "web"
+      ],
+      "prize": "$<span data-currency-value>15,000</span>",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-26T12:17:47.969786+00:00",
+      "updated_at": "2026-12-26T12:17:47.969786+00:00"
     },
     {
       "id": "510f40fbb141a621d9c3c4558d5bf0ae395e3f5336703ef764b02e9b56428d9b",
@@ -229,7 +279,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-24T03:30:00+00:00",
       "ends_at": "2027-01-24T11:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 588 participants",
+      "description": "Devfolio Hackathon (In-Person) • 607 participants",
       "tags": [
         "no restrictions"
       ],
@@ -238,7 +288,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-01T12:31:26.451085+00:00",
-      "updated_at": "2026-12-25T12:57:26.279915+00:00"
+      "updated_at": "2026-12-26T12:17:48.308617+00:00"
     },
     {
       "id": "bbae09226b2144b4099ad75ed6d26690b874c6428490de2093dd9551089a4bf4",
@@ -253,7 +303,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-22T12:30:00+00:00",
       "ends_at": "2027-01-24T00:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1132 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1147 participants",
       "tags": [
         "no restrictions"
       ],
@@ -262,7 +312,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-29T12:08:51.916834+00:00",
-      "updated_at": "2026-12-25T12:57:26.279610+00:00"
+      "updated_at": "2026-12-26T12:17:48.308370+00:00"
     },
     {
       "id": "453cc1864e98104e5ffce5f3a75b3268223bbcd1b4adaab0ec0e77cf70294d77",
@@ -277,7 +327,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-16T03:30:00+00:00",
       "ends_at": "2027-01-17T09:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1146 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1177 participants",
       "tags": [
         "no restrictions"
       ],
@@ -286,7 +336,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-09T19:51:48.619850+00:00",
-      "updated_at": "2026-12-25T12:57:26.280562+00:00"
+      "updated_at": "2026-12-26T12:17:48.308881+00:00"
     },
     {
       "id": "31faed5030b5f1c92bbbf10f6975a96e20868093bbf436620ddf9621e18607ab",
@@ -301,7 +351,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-15T03:30:00+00:00",
       "ends_at": "2027-01-16T09:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 919 participants",
+      "description": "Devfolio Hackathon (In-Person) • 987 participants",
       "tags": [
         "ai",
         "hardware",
@@ -312,7 +362,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-10T21:51:33.527694+00:00",
-      "updated_at": "2026-12-25T12:57:26.280251+00:00"
+      "updated_at": "2026-12-26T12:17:48.309135+00:00"
     },
     {
       "id": "b33498f3a293db4aee53935ca3d723b18daa407d7408d836024ac213e6393367",
@@ -410,7 +460,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-15T13:19:43.632738+00:00",
-      "updated_at": "2026-12-25T12:57:25.179081+00:00"
+      "updated_at": "2026-12-26T12:17:47.967998+00:00"
     },
     {
       "id": "6c9e494e6f6bf54ef3d509dfb18ff9d62e59863d3e432af828e35310b02e265d",
@@ -436,7 +486,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-20T14:47:24.863890+00:00",
-      "updated_at": "2026-12-25T12:57:25.179861+00:00"
+      "updated_at": "2026-12-26T12:17:47.968622+00:00"
     },
     {
       "id": "6c52ebb88ad663cfce6e87bc2b840cd0b697f70cc1b2a4b3955b14f3baed5ad7",
@@ -488,7 +538,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-20T11:30:09.405864+00:00",
-      "updated_at": "2026-12-25T12:57:25.180150+00:00"
+      "updated_at": "2026-12-26T12:17:47.968865+00:00"
     },
     {
       "id": "2cdeb29ce13116c8230fecf5ab552f9105f43d8b19a75d4932a19eb11e444b6a",
@@ -514,7 +564,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-05T15:04:15.598296+00:00",
-      "updated_at": "2026-12-25T12:57:25.179577+00:00"
+      "updated_at": "2026-12-26T12:17:47.968394+00:00"
     },
     {
       "id": "61ecb48493f78596ff0621cbce98dbf4587edbe73f61eed77d9d8c000e9ae991",
@@ -540,7 +590,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-09T19:51:48.216771+00:00",
-      "updated_at": "2026-12-25T12:57:25.180408+00:00"
+      "updated_at": "2026-12-26T12:17:47.969068+00:00"
     },
     {
       "id": "29eabaeebade826782533a685b579fb0e1a1b7b6aff9593d3f5d06bde17dbe44",
@@ -566,7 +616,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-23T12:59:45.938061+00:00",
-      "updated_at": "2026-12-25T12:57:25.180667+00:00"
+      "updated_at": "2026-12-26T12:17:47.969263+00:00"
     },
     {
       "id": "9b25338d4ed5c0ebbbfae5482273f97a067fb33a8bc54c5206b6a1eabc692d5b",
@@ -9346,7 +9396,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-12-23T00:00:00",
-      "updated_at": "2026-12-25T12:57:27.997139+00:00"
+      "updated_at": "2026-12-26T12:17:49.561762+00:00"
     },
     {
       "id": "34765b2b420522c68b5e9fd44d9c159ed4e657e4b62ea2ec26973ef2e5c9eb6b",
@@ -11313,32 +11363,6 @@
       "updated_at": "2026-12-22T13:21:29.084587+00:00"
     },
     {
-      "id": "4f8f68c89faaa9bcb36413956a33d9663d133c212aa1ca482e36d57be30221f1",
-      "fingerprint": "4f8f68c89faaa9bcb36413956a33d9663d133c212aa1ca482e36d57be30221f1",
-      "name": "ETHChiangmai & Longevity Hackathon 2026",
-      "title": "ETHChiangmai & Longevity Hackathon 2026",
-      "link": "https://chiangmai.devfolio.co",
-      "url": "https://chiangmai.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-12-23T16:59:00+00:00",
-      "reg_starts_at": "2026-11-11T13:00:00+00:00",
-      "reg_ends_at": "2026-12-23T16:59:00+00:00",
-      "starts_at": "2026-12-26T01:00:00+00:00",
-      "ends_at": "2026-12-27T01:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 540 participants",
-      "tags": [
-        "ai",
-        "blockchain",
-        "healthtech"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "ended",
-      "benefits": [],
-      "created_at": "2026-11-11T13:26:09.974425+00:00",
-      "updated_at": "2026-12-23T12:59:47.348291+00:00"
-    },
-    {
       "id": "75c0772726348b3f743b50cee8772075848754f60691950d8b8b0f7976e8c89e",
       "fingerprint": "75c0772726348b3f743b50cee8772075848754f60691950d8b8b0f7976e8c89e",
       "name": "SLAY HACKS",
@@ -11363,6 +11387,32 @@
       "benefits": [],
       "created_at": "2026-12-13T20:47:53.684856+00:00",
       "updated_at": "2026-12-25T12:57:25.181422+00:00"
+    },
+    {
+      "id": "7123095a18cf4e384a986a42cf69210c5732bd714af9fa28df6f19eee714edcc",
+      "fingerprint": "7123095a18cf4e384a986a42cf69210c5732bd714af9fa28df6f19eee714edcc",
+      "name": "GenHacks",
+      "title": "GenHacks",
+      "link": "https://genhacks-open.devpost.com",
+      "url": "https://genhacks-open.devpost.com",
+      "source": "Devpost",
+      "deadline": "2026-12-26T00:00:00",
+      "reg_starts_at": "2026-11-01T00:00:00",
+      "reg_ends_at": "2026-12-26T00:00:00",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "Shail & Sharaf",
+      "tags": [
+        "beginner friendly",
+        "iot",
+        "machine learning/ai"
+      ],
+      "prize": "$CAD <span data-currency-value>1,050</span>",
+      "location": "Online",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-12-12T21:27:15.242619+00:00",
+      "updated_at": "2026-12-26T12:17:47.969634+00:00"
     }
   ]
 }
