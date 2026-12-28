@@ -1,21 +1,21 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generated_at": "2026-12-27T12:32:56.865629+00:00",
-    "total_count": 505,
-    "active_count": 21,
-    "open_count": 20,
+    "generated_at": "2026-12-28T15:32:40.408658+00:00",
+    "total_count": 509,
+    "active_count": 25,
+    "open_count": 24,
     "upcoming_count": 1,
     "ended_count": 76,
     "unknown_count": 408,
     "sources": {
-      "Devfolio": 52,
-      "Devpost": 45,
+      "Devfolio": 55,
+      "Devpost": 46,
       "Unstop": 408
     },
     "formats": {
-      "Online": 67,
-      "In-Person": 224,
+      "Online": 69,
+      "In-Person": 226,
       "Hybrid": 212,
       "Unknown": 2
     },
@@ -57,7 +57,7 @@
       "reg_ends_at": "2026-12-28T18:29:00+00:00",
       "starts_at": "2027-02-05T02:30:00+00:00",
       "ends_at": "2027-02-06T14:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 2183 participants",
+      "description": "Devfolio Hackathon (In-Person) • 3016 participants",
       "tags": [
         "no restrictions"
       ],
@@ -66,7 +66,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-31T11:34:39.825815+00:00",
-      "updated_at": "2026-12-26T12:17:48.307322+00:00"
+      "updated_at": "2026-12-28T15:32:39.178736+00:00"
     },
     {
       "id": "186f24a55fd14a62f5146ec44f9351c67366e27e7d478fcde57898eb8f9e5b40",
@@ -105,7 +105,7 @@
       "reg_ends_at": "2026-12-30T03:30:00+00:00",
       "starts_at": "2026-12-30T03:30:00+00:00",
       "ends_at": "2026-12-31T15:30:00+00:00",
-      "description": "Devfolio Hackathon (Online) • 324 participants",
+      "description": "Devfolio Hackathon (Online) • 528 participants",
       "tags": [
         "no restrictions"
       ],
@@ -114,7 +114,31 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-20T11:30:10.690450+00:00",
-      "updated_at": "2026-12-26T12:17:48.307577+00:00"
+      "updated_at": "2026-12-28T15:32:39.178970+00:00"
+    },
+    {
+      "id": "f4a5c5f44c1651c48cf8eb4feacaa5929e5f9a19940f740dfe941bd5268cbefe",
+      "fingerprint": "f4a5c5f44c1651c48cf8eb4feacaa5929e5f9a19940f740dfe941bd5268cbefe",
+      "name": "HorizonFest 2027",
+      "title": "HorizonFest 2027",
+      "link": "https://horizonfest2027.devfolio.co",
+      "url": "https://horizonfest2027.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-12-30T06:15:00+00:00",
+      "reg_starts_at": "2026-12-27T14:45:00+00:00",
+      "reg_ends_at": "2026-12-30T06:15:00+00:00",
+      "starts_at": "2027-01-01T02:15:00+00:00",
+      "ends_at": "2027-01-02T00:15:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 27 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-28T15:32:39.179160+00:00",
+      "updated_at": "2026-12-28T15:32:39.179160+00:00"
     },
     {
       "id": "179e4ea600162dbf4a1f0f065dec56a2188aefa47de550b3cae1069a38d24356",
@@ -129,7 +153,7 @@
       "reg_ends_at": "2026-12-30T18:29:00+00:00",
       "starts_at": "2027-01-29T04:30:00+00:00",
       "ends_at": "2027-01-30T04:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 2195 participants",
+      "description": "Devfolio Hackathon (In-Person) • 2597 participants",
       "tags": [
         "no restrictions"
       ],
@@ -138,7 +162,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-07T12:18:48.213259+00:00",
-      "updated_at": "2026-12-26T12:17:48.307859+00:00"
+      "updated_at": "2026-12-28T15:32:39.179343+00:00"
     },
     {
       "id": "7b2963fbd7e4367093cc5125809c3a5e196690f2c92f732d03e0ede41b78daf6",
@@ -153,7 +177,7 @@
       "reg_ends_at": "2026-12-30T18:30:00+00:00",
       "starts_at": "2027-01-09T18:30:00+00:00",
       "ends_at": "2027-01-19T18:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1520 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1793 participants",
       "tags": [
         "no restrictions"
       ],
@@ -162,7 +186,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-07T18:12:56.991671+00:00",
-      "updated_at": "2026-12-26T12:17:48.308113+00:00"
+      "updated_at": "2026-12-28T15:32:39.179524+00:00"
     },
     {
       "id": "390e9f05f4781641c091be8ef36267cf857db74708d192f322c30958e12a6030",
@@ -188,7 +212,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-26T12:17:47.969786+00:00",
-      "updated_at": "2026-12-27T12:32:40.690343+00:00"
+      "updated_at": "2026-12-28T15:32:37.759440+00:00"
     },
     {
       "id": "510f40fbb141a621d9c3c4558d5bf0ae395e3f5336703ef764b02e9b56428d9b",
@@ -203,7 +227,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-24T03:30:00+00:00",
       "ends_at": "2027-01-24T11:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 607 participants",
+      "description": "Devfolio Hackathon (In-Person) • 651 participants",
       "tags": [
         "no restrictions"
       ],
@@ -212,7 +236,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-01T12:31:26.451085+00:00",
-      "updated_at": "2026-12-26T12:17:48.308617+00:00"
+      "updated_at": "2026-12-28T15:32:39.180071+00:00"
     },
     {
       "id": "bbae09226b2144b4099ad75ed6d26690b874c6428490de2093dd9551089a4bf4",
@@ -251,7 +275,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-16T03:30:00+00:00",
       "ends_at": "2027-01-17T09:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1177 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1264 participants",
       "tags": [
         "no restrictions"
       ],
@@ -260,7 +284,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-09T19:51:48.619850+00:00",
-      "updated_at": "2026-12-26T12:17:48.308881+00:00"
+      "updated_at": "2026-12-28T15:32:39.179701+00:00"
     },
     {
       "id": "31faed5030b5f1c92bbbf10f6975a96e20868093bbf436620ddf9621e18607ab",
@@ -275,7 +299,7 @@
       "reg_ends_at": "2026-12-31T18:29:00+00:00",
       "starts_at": "2027-01-15T03:30:00+00:00",
       "ends_at": "2027-01-16T09:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 987 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1163 participants",
       "tags": [
         "ai",
         "hardware",
@@ -286,7 +310,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-10T21:51:33.527694+00:00",
-      "updated_at": "2026-12-26T12:17:48.309135+00:00"
+      "updated_at": "2026-12-28T15:32:39.179893+00:00"
     },
     {
       "id": "b33498f3a293db4aee53935ca3d723b18daa407d7408d836024ac213e6393367",
@@ -337,6 +361,54 @@
       "updated_at": "2026-12-25T12:57:26.281200+00:00"
     },
     {
+      "id": "4b7898d1f2a1004be6f178ddd57730bde33c2b2b9e469d7109506e0c145da3a5",
+      "fingerprint": "4b7898d1f2a1004be6f178ddd57730bde33c2b2b9e469d7109506e0c145da3a5",
+      "name": "UEC BuildFest Hackathon 2027",
+      "title": "UEC BuildFest Hackathon 2027",
+      "link": "https://uec-buildfest.devfolio.co",
+      "url": "https://uec-buildfest.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2027-01-03T18:29:00+00:00",
+      "reg_starts_at": "2026-12-22T18:30:00+00:00",
+      "reg_ends_at": "2027-01-03T18:29:00+00:00",
+      "starts_at": "2026-12-24T18:30:00+00:00",
+      "ends_at": "2027-01-03T18:29:00+00:00",
+      "description": "Devfolio Hackathon (Online) • 22 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-28T15:32:39.180428+00:00",
+      "updated_at": "2026-12-28T15:32:39.180428+00:00"
+    },
+    {
+      "id": "658285aab187389cfad2c4850d40e341bb7853a2477e0fa650f064c3cf12f5e5",
+      "fingerprint": "658285aab187389cfad2c4850d40e341bb7853a2477e0fa650f064c3cf12f5e5",
+      "name": "Incursion of Coders -Hackathon (8 Hour)",
+      "title": "Incursion of Coders -Hackathon (8 Hour)",
+      "link": "https://incursion-of-coders-hackathon-hour.devfolio.co",
+      "url": "https://incursion-of-coders-hackathon-hour.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2027-01-03T18:29:00+00:00",
+      "reg_starts_at": "2026-12-26T02:30:00+00:00",
+      "reg_ends_at": "2027-01-03T18:29:00+00:00",
+      "starts_at": "2027-01-04T02:30:00+00:00",
+      "ends_at": "2027-01-04T10:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 10 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-28T15:32:39.180249+00:00",
+      "updated_at": "2026-12-28T15:32:39.180249+00:00"
+    },
+    {
       "id": "9525d29c48fbb68205a946005255f0683113e468ad641f017ad2ea50c5cd5769",
       "fingerprint": "9525d29c48fbb68205a946005255f0683113e468ad641f017ad2ea50c5cd5769",
       "name": "Makeathon 9.0",
@@ -384,7 +456,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-15T13:19:43.632738+00:00",
-      "updated_at": "2026-12-27T12:32:40.688873+00:00"
+      "updated_at": "2026-12-28T15:32:37.758351+00:00"
     },
     {
       "id": "6c9e494e6f6bf54ef3d509dfb18ff9d62e59863d3e432af828e35310b02e265d",
@@ -410,7 +482,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-20T14:47:24.863890+00:00",
-      "updated_at": "2026-12-27T12:32:40.689419+00:00"
+      "updated_at": "2026-12-28T15:32:37.758833+00:00"
     },
     {
       "id": "6c52ebb88ad663cfce6e87bc2b840cd0b697f70cc1b2a4b3955b14f3baed5ad7",
@@ -436,7 +508,31 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-10T14:09:38.796717+00:00",
-      "updated_at": "2026-12-27T12:32:40.690537+00:00"
+      "updated_at": "2026-12-28T15:32:37.759580+00:00"
+    },
+    {
+      "id": "5cdb89b9b5ebc2d7beb1a348cf2359901d81402cea5420990b0b2b44411b4f90",
+      "fingerprint": "5cdb89b9b5ebc2d7beb1a348cf2359901d81402cea5420990b0b2b44411b4f90",
+      "name": "Syntax Hacks 2026",
+      "title": "Syntax Hacks 2026",
+      "link": "https://syntax-hacks-2026.devpost.com",
+      "url": "https://syntax-hacks-2026.devpost.com",
+      "source": "Devpost",
+      "deadline": "2027-01-17T00:00:00",
+      "reg_starts_at": "2026-12-14T00:00:00",
+      "reg_ends_at": "2027-01-17T00:00:00",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "Syntax Hacks Team",
+      "tags": [
+        "open ended"
+      ],
+      "prize": "$<span data-currency-value>0</span>",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-28T15:32:37.759723+00:00",
+      "updated_at": "2026-12-28T15:32:37.759723+00:00"
     },
     {
       "id": "51992ad95f03f0c3ab1fdac354fb064ab4daded82d433bf0b179a54d54a9ae10",
@@ -462,7 +558,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-20T11:30:09.405864+00:00",
-      "updated_at": "2026-12-27T12:32:40.689636+00:00"
+      "updated_at": "2026-12-28T15:32:37.758991+00:00"
     },
     {
       "id": "2cdeb29ce13116c8230fecf5ab552f9105f43d8b19a75d4932a19eb11e444b6a",
@@ -488,7 +584,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-05T15:04:15.598296+00:00",
-      "updated_at": "2026-12-27T12:32:40.689211+00:00"
+      "updated_at": "2026-12-28T15:32:37.758639+00:00"
     },
     {
       "id": "61ecb48493f78596ff0621cbce98dbf4587edbe73f61eed77d9d8c000e9ae991",
@@ -514,7 +610,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-09T19:51:48.216771+00:00",
-      "updated_at": "2026-12-27T12:32:40.689839+00:00"
+      "updated_at": "2026-12-28T15:32:37.759145+00:00"
     },
     {
       "id": "29eabaeebade826782533a685b579fb0e1a1b7b6aff9593d3f5d06bde17dbe44",
@@ -540,7 +636,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-23T12:59:45.938061+00:00",
-      "updated_at": "2026-12-27T12:32:40.690031+00:00"
+      "updated_at": "2026-12-28T15:32:37.759295+00:00"
     },
     {
       "id": "9b25338d4ed5c0ebbbfae5482273f97a067fb33a8bc54c5206b6a1eabc692d5b",
@@ -9320,7 +9416,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-12-23T00:00:00",
-      "updated_at": "2026-12-27T12:32:56.831068+00:00"
+      "updated_at": "2026-12-28T15:32:40.367813+00:00"
     },
     {
       "id": "34765b2b420522c68b5e9fd44d9c159ed4e657e4b62ea2ec26973ef2e5c9eb6b",
