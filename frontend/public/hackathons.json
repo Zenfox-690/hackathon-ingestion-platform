@@ -1,21 +1,21 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generated_at": "2026-12-31T13:48:56.884371+00:00",
-    "total_count": 509,
-    "active_count": 18,
-    "open_count": 17,
+    "generated_at": "2027-01-01T14:23:12.676208+00:00",
+    "total_count": 512,
+    "active_count": 21,
+    "open_count": 20,
     "upcoming_count": 1,
     "ended_count": 83,
     "unknown_count": 408,
     "sources": {
-      "Devfolio": 55,
+      "Devfolio": 58,
       "Devpost": 46,
       "Unstop": 408
     },
     "formats": {
       "Online": 69,
-      "In-Person": 226,
+      "In-Person": 229,
       "Hybrid": 212,
       "Unknown": 2
     },
@@ -45,19 +45,19 @@
   },
   "hackathons": [
     {
-      "id": "510f40fbb141a621d9c3c4558d5bf0ae395e3f5336703ef764b02e9b56428d9b",
-      "fingerprint": "510f40fbb141a621d9c3c4558d5bf0ae395e3f5336703ef764b02e9b56428d9b",
-      "name": "Hack Nexus 2027",
-      "title": "Hack Nexus 2027",
-      "link": "https://hack-nexus.devfolio.co",
-      "url": "https://hack-nexus.devfolio.co",
+      "id": "179e4ea600162dbf4a1f0f065dec56a2188aefa47de550b3cae1069a38d24356",
+      "fingerprint": "179e4ea600162dbf4a1f0f065dec56a2188aefa47de550b3cae1069a38d24356",
+      "name": "Innerve 11.0",
+      "title": "Innerve 11.0",
+      "link": "https://innerve-11.devfolio.co",
+      "url": "https://innerve-11.devfolio.co",
       "source": "Devfolio",
-      "deadline": "2026-12-31T18:29:00+00:00",
-      "reg_starts_at": "2026-10-31T18:30:00+00:00",
-      "reg_ends_at": "2026-12-31T18:29:00+00:00",
-      "starts_at": "2027-01-24T03:30:00+00:00",
-      "ends_at": "2027-01-24T11:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 733 participants",
+      "deadline": "2027-01-02T18:29:00+00:00",
+      "reg_starts_at": "2026-11-06T18:30:00+00:00",
+      "reg_ends_at": "2027-01-02T18:29:00+00:00",
+      "starts_at": "2027-01-29T04:30:00+00:00",
+      "ends_at": "2027-01-30T04:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 4330 participants",
       "tags": [
         "no restrictions"
       ],
@@ -65,82 +65,8 @@
       "location": "In-Person",
       "status": "open",
       "benefits": [],
-      "created_at": "2026-11-01T12:31:26.451085+00:00",
-      "updated_at": "2026-12-30T13:33:21.452010+00:00"
-    },
-    {
-      "id": "bbae09226b2144b4099ad75ed6d26690b874c6428490de2093dd9551089a4bf4",
-      "fingerprint": "bbae09226b2144b4099ad75ed6d26690b874c6428490de2093dd9551089a4bf4",
-      "name": "HACK WITH GDG S4",
-      "title": "HACK WITH GDG S4",
-      "link": "https://hack-with-gdg-s4.devfolio.co",
-      "url": "https://hack-with-gdg-s4.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-12-31T18:29:00+00:00",
-      "reg_starts_at": "2026-08-23T18:30:00+00:00",
-      "reg_ends_at": "2026-12-31T18:29:00+00:00",
-      "starts_at": "2027-01-22T12:30:00+00:00",
-      "ends_at": "2027-01-24T00:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1147 participants",
-      "tags": [
-        "no restrictions"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "open",
-      "benefits": [],
-      "created_at": "2026-10-29T12:08:51.916834+00:00",
-      "updated_at": "2026-12-26T12:17:48.308370+00:00"
-    },
-    {
-      "id": "453cc1864e98104e5ffce5f3a75b3268223bbcd1b4adaab0ec0e77cf70294d77",
-      "fingerprint": "453cc1864e98104e5ffce5f3a75b3268223bbcd1b4adaab0ec0e77cf70294d77",
-      "name": "GOA BUILDATHON 27",
-      "title": "GOA BUILDATHON 27",
-      "link": "https://goa-buildathon.devfolio.co",
-      "url": "https://goa-buildathon.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-12-31T18:29:00+00:00",
-      "reg_starts_at": "2026-10-29T14:00:00+00:00",
-      "reg_ends_at": "2026-12-31T18:29:00+00:00",
-      "starts_at": "2027-01-16T03:30:00+00:00",
-      "ends_at": "2027-01-17T09:00:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1341 participants",
-      "tags": [
-        "no restrictions"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "open",
-      "benefits": [],
-      "created_at": "2026-12-09T19:51:48.619850+00:00",
-      "updated_at": "2026-12-30T13:33:21.452428+00:00"
-    },
-    {
-      "id": "31faed5030b5f1c92bbbf10f6975a96e20868093bbf436620ddf9621e18607ab",
-      "fingerprint": "31faed5030b5f1c92bbbf10f6975a96e20868093bbf436620ddf9621e18607ab",
-      "name": "Techacks 5.0",
-      "title": "Techacks 5.0",
-      "link": "https://techacks05.devfolio.co",
-      "url": "https://techacks05.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-12-31T18:29:00+00:00",
-      "reg_starts_at": "2026-11-08T03:30:00+00:00",
-      "reg_ends_at": "2026-12-31T18:29:00+00:00",
-      "starts_at": "2027-01-15T03:30:00+00:00",
-      "ends_at": "2027-01-16T09:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1351 participants",
-      "tags": [
-        "ai",
-        "hardware",
-        "healthtech"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "open",
-      "benefits": [],
-      "created_at": "2026-12-10T21:51:33.527694+00:00",
-      "updated_at": "2026-12-30T13:33:21.452869+00:00"
+      "created_at": "2026-11-07T12:18:48.213259+00:00",
+      "updated_at": "2027-01-01T14:23:10.992747+00:00"
     },
     {
       "id": "b33498f3a293db4aee53935ca3d723b18daa407d7408d836024ac213e6393367",
@@ -155,7 +81,7 @@
       "reg_ends_at": "2027-01-03T18:29:00+00:00",
       "starts_at": "2027-01-22T04:30:00+00:00",
       "ends_at": "2027-01-24T06:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 1059 participants",
+      "description": "Devfolio Hackathon (In-Person) • 1153 participants",
       "tags": [
         "no restrictions"
       ],
@@ -164,7 +90,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-10-29T12:08:51.917264+00:00",
-      "updated_at": "2026-12-30T13:33:21.453728+00:00"
+      "updated_at": "2027-01-01T14:23:10.993268+00:00"
     },
     {
       "id": "ca4b4241470c83b3b5d8a2444e77c5f0ec456b382fa5d070afcf24f88e7bce26",
@@ -179,7 +105,7 @@
       "reg_ends_at": "2027-01-03T18:29:00+00:00",
       "starts_at": "2027-01-06T03:00:00+00:00",
       "ends_at": "2027-01-07T10:15:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 118 participants",
+      "description": "Devfolio Hackathon (In-Person) • 133 participants",
       "tags": [
         "no restrictions"
       ],
@@ -188,31 +114,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-17T12:15:33.999248+00:00",
-      "updated_at": "2026-12-30T13:33:21.454146+00:00"
-    },
-    {
-      "id": "4b7898d1f2a1004be6f178ddd57730bde33c2b2b9e469d7109506e0c145da3a5",
-      "fingerprint": "4b7898d1f2a1004be6f178ddd57730bde33c2b2b9e469d7109506e0c145da3a5",
-      "name": "UEC BuildFest Hackathon 2027",
-      "title": "UEC BuildFest Hackathon 2027",
-      "link": "https://uec-buildfest.devfolio.co",
-      "url": "https://uec-buildfest.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2027-01-03T18:29:00+00:00",
-      "reg_starts_at": "2026-12-22T18:30:00+00:00",
-      "reg_ends_at": "2027-01-03T18:29:00+00:00",
-      "starts_at": "2026-12-24T18:30:00+00:00",
-      "ends_at": "2027-01-15T18:29:00+00:00",
-      "description": "Devfolio Hackathon (Online) • 35 participants",
-      "tags": [
-        "no restrictions"
-      ],
-      "prize": "Unknown",
-      "location": "Online",
-      "status": "open",
-      "benefits": [],
-      "created_at": "2026-12-28T15:32:39.180428+00:00",
-      "updated_at": "2026-12-30T13:33:21.454560+00:00"
+      "updated_at": "2027-01-01T14:23:10.994179+00:00"
     },
     {
       "id": "658285aab187389cfad2c4850d40e341bb7853a2477e0fa650f064c3cf12f5e5",
@@ -227,7 +129,7 @@
       "reg_ends_at": "2027-01-03T18:29:00+00:00",
       "starts_at": "2027-01-04T02:30:00+00:00",
       "ends_at": "2027-01-04T10:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 19 participants",
+      "description": "Devfolio Hackathon (In-Person) • 30 participants",
       "tags": [
         "no restrictions"
       ],
@@ -236,7 +138,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-28T15:32:39.180249+00:00",
-      "updated_at": "2026-12-30T13:33:21.453283+00:00"
+      "updated_at": "2027-01-01T14:23:10.993715+00:00"
     },
     {
       "id": "9525d29c48fbb68205a946005255f0683113e468ad641f017ad2ea50c5cd5769",
@@ -263,6 +165,79 @@
       "updated_at": "2026-12-15T00:14:42.673531+00:00"
     },
     {
+      "id": "186f24a55fd14a62f5146ec44f9351c67366e27e7d478fcde57898eb8f9e5b40",
+      "fingerprint": "186f24a55fd14a62f5146ec44f9351c67366e27e7d478fcde57898eb8f9e5b40",
+      "name": "SKYVEX'27",
+      "title": "SKYVEX'27",
+      "link": "https://skyvex.devfolio.co",
+      "url": "https://skyvex.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2027-01-09T18:29:00+00:00",
+      "reg_starts_at": "2026-12-15T13:00:00+00:00",
+      "reg_ends_at": "2027-01-09T18:29:00+00:00",
+      "starts_at": "2026-12-15T13:00:00+00:00",
+      "ends_at": "2027-01-09T18:30:00+00:00",
+      "description": "Devfolio Hackathon (Online) • 304 participants",
+      "tags": [
+        "ai",
+        "healthtech"
+      ],
+      "prize": "Unknown",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-16T01:50:38.116081+00:00",
+      "updated_at": "2027-01-01T14:23:10.994600+00:00"
+    },
+    {
+      "id": "7b2963fbd7e4367093cc5125809c3a5e196690f2c92f732d03e0ede41b78daf6",
+      "fingerprint": "7b2963fbd7e4367093cc5125809c3a5e196690f2c92f732d03e0ede41b78daf6",
+      "name": "Winter of Code 6.0",
+      "title": "Winter of Code 6.0",
+      "link": "https://woc6.devfolio.co",
+      "url": "https://woc6.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2027-01-10T18:29:00+00:00",
+      "reg_starts_at": "2026-11-22T18:30:00+00:00",
+      "reg_ends_at": "2027-01-10T18:29:00+00:00",
+      "starts_at": "2027-01-09T18:30:00+00:00",
+      "ends_at": "2027-01-19T18:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 2337 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-07T18:12:56.991671+00:00",
+      "updated_at": "2027-01-01T14:23:10.995042+00:00"
+    },
+    {
+      "id": "eabb9711e19261af3d2496e7481903897767f96bc7ca52ae28e751384f63b699",
+      "fingerprint": "eabb9711e19261af3d2496e7481903897767f96bc7ca52ae28e751384f63b699",
+      "name": "PeakHacks 2027",
+      "title": "PeakHacks 2027",
+      "link": "https://peakhacks-2027.devfolio.co",
+      "url": "https://peakhacks-2027.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2027-01-10T18:29:00+00:00",
+      "reg_starts_at": "2026-12-09T18:30:00+00:00",
+      "reg_ends_at": "2027-01-10T18:29:00+00:00",
+      "starts_at": "2027-01-16T05:30:00+00:00",
+      "ends_at": "2027-01-17T05:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 246 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2027-01-01T14:23:10.995466+00:00",
+      "updated_at": "2027-01-01T14:23:10.995466+00:00"
+    },
+    {
       "id": "099bd87a20df98d809300d37c0a447f5a464d466fe7572e4277373da06769e42",
       "fingerprint": "099bd87a20df98d809300d37c0a447f5a464d466fe7572e4277373da06769e42",
       "name": "Open Agentic Web Challenge",
@@ -286,7 +261,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-15T13:19:43.632738+00:00",
-      "updated_at": "2026-12-31T13:48:40.791251+00:00"
+      "updated_at": "2027-01-01T14:23:09.862175+00:00"
     },
     {
       "id": "6c9e494e6f6bf54ef3d509dfb18ff9d62e59863d3e432af828e35310b02e265d",
@@ -312,7 +287,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-20T14:47:24.863890+00:00",
-      "updated_at": "2026-12-31T13:48:40.791878+00:00"
+      "updated_at": "2027-01-01T14:23:09.863471+00:00"
     },
     {
       "id": "6c52ebb88ad663cfce6e87bc2b840cd0b697f70cc1b2a4b3955b14f3baed5ad7",
@@ -338,7 +313,79 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-11-10T14:09:38.796717+00:00",
-      "updated_at": "2026-12-31T13:48:40.792783+00:00"
+      "updated_at": "2027-01-01T14:23:09.865987+00:00"
+    },
+    {
+      "id": "4b7898d1f2a1004be6f178ddd57730bde33c2b2b9e469d7109506e0c145da3a5",
+      "fingerprint": "4b7898d1f2a1004be6f178ddd57730bde33c2b2b9e469d7109506e0c145da3a5",
+      "name": "UEC BuildFest Hackathon 2027",
+      "title": "UEC BuildFest Hackathon 2027",
+      "link": "https://uec-buildfest.devfolio.co",
+      "url": "https://uec-buildfest.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2027-01-15T18:29:00+00:00",
+      "reg_starts_at": "2026-12-22T18:30:00+00:00",
+      "reg_ends_at": "2027-01-15T18:29:00+00:00",
+      "starts_at": "2026-12-24T18:30:00+00:00",
+      "ends_at": "2027-01-20T18:29:00+00:00",
+      "description": "Devfolio Hackathon (Online) • 65 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-12-28T15:32:39.180428+00:00",
+      "updated_at": "2027-01-01T14:23:10.995890+00:00"
+    },
+    {
+      "id": "fa6ebd3b7f3577c5930b31e976f838379726c48e4d098db5ccdb656005ebe89f",
+      "fingerprint": "fa6ebd3b7f3577c5930b31e976f838379726c48e4d098db5ccdb656005ebe89f",
+      "name": "DevNexus Vidisha",
+      "title": "DevNexus Vidisha",
+      "link": "https://devnexus-3.devfolio.co",
+      "url": "https://devnexus-3.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2027-01-15T18:29:00+00:00",
+      "reg_starts_at": "2026-12-14T18:30:00+00:00",
+      "reg_ends_at": "2027-01-15T18:29:00+00:00",
+      "starts_at": "2027-01-24T04:30:00+00:00",
+      "ends_at": "2027-01-24T11:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 27 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2027-01-01T14:23:10.996790+00:00",
+      "updated_at": "2027-01-01T14:23:10.996790+00:00"
+    },
+    {
+      "id": "a37d921d5997726bf81956ad8a6d6384d6c68c858bdc0cb6323491ddb57a3b66",
+      "fingerprint": "a37d921d5997726bf81956ad8a6d6384d6c68c858bdc0cb6323491ddb57a3b66",
+      "name": "Electrothon 9.0",
+      "title": "Electrothon 9.0",
+      "link": "https://electrothon-9.devfolio.co",
+      "url": "https://electrothon-9.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2027-01-15T18:29:00+00:00",
+      "reg_starts_at": "2026-12-15T11:30:00+00:00",
+      "reg_ends_at": "2027-01-15T18:29:00+00:00",
+      "starts_at": "2027-03-05T06:30:00+00:00",
+      "ends_at": "2027-03-07T07:00:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 131 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2027-01-01T14:23:10.996372+00:00",
+      "updated_at": "2027-01-01T14:23:10.996372+00:00"
     },
     {
       "id": "5cdb89b9b5ebc2d7beb1a348cf2359901d81402cea5420990b0b2b44411b4f90",
@@ -362,7 +409,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-28T15:32:37.759723+00:00",
-      "updated_at": "2026-12-31T13:48:40.792960+00:00"
+      "updated_at": "2027-01-01T14:23:09.865511+00:00"
     },
     {
       "id": "51992ad95f03f0c3ab1fdac354fb064ab4daded82d433bf0b179a54d54a9ae10",
@@ -388,7 +435,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-20T11:30:09.405864+00:00",
-      "updated_at": "2026-12-31T13:48:40.792090+00:00"
+      "updated_at": "2027-01-01T14:23:09.864038+00:00"
     },
     {
       "id": "2cdeb29ce13116c8230fecf5ab552f9105f43d8b19a75d4932a19eb11e444b6a",
@@ -414,7 +461,33 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-05T15:04:15.598296+00:00",
-      "updated_at": "2026-12-31T13:48:40.791657+00:00"
+      "updated_at": "2027-01-01T14:23:09.862919+00:00"
+    },
+    {
+      "id": "e7ddf8b4db2c03cf72bb65e254d42aeea228c1350a66f4f230fad1588d524441",
+      "fingerprint": "e7ddf8b4db2c03cf72bb65e254d42aeea228c1350a66f4f230fad1588d524441",
+      "name": "Learn AR with SPECS",
+      "title": "Learn AR with SPECS",
+      "link": "https://learn-specs.devpost.com",
+      "url": "https://learn-specs.devpost.com",
+      "source": "Devpost",
+      "deadline": "2027-01-25T00:00:00",
+      "reg_starts_at": "2026-12-22T00:00:00",
+      "reg_ends_at": "2027-01-25T00:00:00",
+      "starts_at": "",
+      "ends_at": "",
+      "description": "Devpost",
+      "tags": [
+        "ar/vr",
+        "design",
+        "machine learning/ai"
+      ],
+      "prize": "$<span data-currency-value>2,500</span>",
+      "location": "Online",
+      "status": "open",
+      "benefits": [],
+      "created_at": "2026-10-27T11:32:47.362724+00:00",
+      "updated_at": "2027-01-01T14:23:09.866476+00:00"
     },
     {
       "id": "61ecb48493f78596ff0621cbce98dbf4587edbe73f61eed77d9d8c000e9ae991",
@@ -440,7 +513,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-09T19:51:48.216771+00:00",
-      "updated_at": "2026-12-31T13:48:40.792470+00:00"
+      "updated_at": "2027-01-01T14:23:09.864996+00:00"
     },
     {
       "id": "29eabaeebade826782533a685b579fb0e1a1b7b6aff9593d3f5d06bde17dbe44",
@@ -466,7 +539,7 @@
       "status": "open",
       "benefits": [],
       "created_at": "2026-12-23T12:59:45.938061+00:00",
-      "updated_at": "2026-12-31T13:48:40.792285+00:00"
+      "updated_at": "2027-01-01T14:23:09.864529+00:00"
     },
     {
       "id": "9b25338d4ed5c0ebbbfae5482273f97a067fb33a8bc54c5206b6a1eabc692d5b",
@@ -9246,7 +9319,7 @@
       "status": "unknown",
       "benefits": [],
       "created_at": "2026-12-23T00:00:00",
-      "updated_at": "2026-12-31T13:48:56.849435+00:00"
+      "updated_at": "2027-01-01T14:23:12.597253+00:00"
     },
     {
       "id": "34765b2b420522c68b5e9fd44d9c159ed4e657e4b62ea2ec26973ef2e5c9eb6b",
@@ -10291,32 +10364,6 @@
       "updated_at": "2026-11-08T12:38:24.643638+00:00"
     },
     {
-      "id": "e7ddf8b4db2c03cf72bb65e254d42aeea228c1350a66f4f230fad1588d524441",
-      "fingerprint": "e7ddf8b4db2c03cf72bb65e254d42aeea228c1350a66f4f230fad1588d524441",
-      "name": "Learn AR with SPECS",
-      "title": "Learn AR with SPECS",
-      "link": "https://learn-specs.devpost.com",
-      "url": "https://learn-specs.devpost.com",
-      "source": "Devpost",
-      "deadline": "2026-11-09T00:00:00",
-      "reg_starts_at": "2026-10-15T00:00:00",
-      "reg_ends_at": "2026-11-09T00:00:00",
-      "starts_at": "",
-      "ends_at": "",
-      "description": "Devpost",
-      "tags": [
-        "ar/vr",
-        "design",
-        "machine learning/ai"
-      ],
-      "prize": "$<span data-currency-value>2,500</span>",
-      "location": "Online",
-      "status": "ended",
-      "benefits": [],
-      "created_at": "2026-10-27T11:32:47.362724+00:00",
-      "updated_at": "2026-11-09T14:57:07.631787+00:00"
-    },
-    {
       "id": "d259f1566df1119dd64af63caf7def19757252cc336b90740165fafb977bf887",
       "fingerprint": "d259f1566df1119dd64af63caf7def19757252cc336b90740165fafb977bf887",
       "name": "Hack-a-Sol 2026",
@@ -11341,30 +11388,6 @@
       "updated_at": "2026-12-27T12:32:40.690214+00:00"
     },
     {
-      "id": "186f24a55fd14a62f5146ec44f9351c67366e27e7d478fcde57898eb8f9e5b40",
-      "fingerprint": "186f24a55fd14a62f5146ec44f9351c67366e27e7d478fcde57898eb8f9e5b40",
-      "name": "SKYVEX'27",
-      "title": "SKYVEX'27",
-      "link": "https://skyvex.devfolio.co",
-      "url": "https://skyvex.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-12-28T18:29:00+00:00",
-      "reg_starts_at": "2026-12-15T13:00:00+00:00",
-      "reg_ends_at": "2026-12-28T18:29:00+00:00",
-      "starts_at": "2026-12-15T13:00:00+00:00",
-      "ends_at": "2026-12-28T18:30:00+00:00",
-      "description": "Devfolio Hackathon (Online) • 30 participants",
-      "tags": [
-        "ai"
-      ],
-      "prize": "Unknown",
-      "location": "Online",
-      "status": "ended",
-      "benefits": [],
-      "created_at": "2026-12-16T01:50:38.116081+00:00",
-      "updated_at": "2026-12-16T16:38:07.939620+00:00"
-    },
-    {
       "id": "a3b585f2c17176e89d5a33df0a7a7136477999b9c64e24313b9b12e2d303b31b",
       "fingerprint": "a3b585f2c17176e89d5a33df0a7a7136477999b9c64e24313b9b12e2d303b31b",
       "name": "Hacksprint 3.0",
@@ -11411,54 +11434,6 @@
       "benefits": [],
       "created_at": "2026-12-20T11:30:10.690450+00:00",
       "updated_at": "2026-12-29T14:25:53.052967+00:00"
-    },
-    {
-      "id": "179e4ea600162dbf4a1f0f065dec56a2188aefa47de550b3cae1069a38d24356",
-      "fingerprint": "179e4ea600162dbf4a1f0f065dec56a2188aefa47de550b3cae1069a38d24356",
-      "name": "Innerve 11.0",
-      "title": "Innerve 11.0",
-      "link": "https://innerve-11.devfolio.co",
-      "url": "https://innerve-11.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-12-30T18:29:00+00:00",
-      "reg_starts_at": "2026-11-06T18:30:00+00:00",
-      "reg_ends_at": "2026-12-30T18:29:00+00:00",
-      "starts_at": "2027-01-29T04:30:00+00:00",
-      "ends_at": "2027-01-30T04:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 3406 participants",
-      "tags": [
-        "no restrictions"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "ended",
-      "benefits": [],
-      "created_at": "2026-11-07T12:18:48.213259+00:00",
-      "updated_at": "2026-12-30T13:33:21.450671+00:00"
-    },
-    {
-      "id": "7b2963fbd7e4367093cc5125809c3a5e196690f2c92f732d03e0ede41b78daf6",
-      "fingerprint": "7b2963fbd7e4367093cc5125809c3a5e196690f2c92f732d03e0ede41b78daf6",
-      "name": "Winter of Code 6.0",
-      "title": "Winter of Code 6.0",
-      "link": "https://woc6.devfolio.co",
-      "url": "https://woc6.devfolio.co",
-      "source": "Devfolio",
-      "deadline": "2026-12-30T18:30:00+00:00",
-      "reg_starts_at": "2026-11-22T18:30:00+00:00",
-      "reg_ends_at": "2026-12-30T18:30:00+00:00",
-      "starts_at": "2027-01-09T18:30:00+00:00",
-      "ends_at": "2027-01-19T18:30:00+00:00",
-      "description": "Devfolio Hackathon (In-Person) • 2041 participants",
-      "tags": [
-        "no restrictions"
-      ],
-      "prize": "Unknown",
-      "location": "In-Person",
-      "status": "ended",
-      "benefits": [],
-      "created_at": "2026-12-07T18:12:56.991671+00:00",
-      "updated_at": "2026-12-30T13:33:21.451136+00:00"
     },
     {
       "id": "390e9f05f4781641c091be8ef36267cf857db74708d192f322c30958e12a6030",
@@ -11509,6 +11484,104 @@
       "benefits": [],
       "created_at": "2026-12-28T15:32:39.179160+00:00",
       "updated_at": "2026-12-30T13:33:21.451579+00:00"
+    },
+    {
+      "id": "510f40fbb141a621d9c3c4558d5bf0ae395e3f5336703ef764b02e9b56428d9b",
+      "fingerprint": "510f40fbb141a621d9c3c4558d5bf0ae395e3f5336703ef764b02e9b56428d9b",
+      "name": "Hack Nexus 2027",
+      "title": "Hack Nexus 2027",
+      "link": "https://hack-nexus.devfolio.co",
+      "url": "https://hack-nexus.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-12-31T18:29:00+00:00",
+      "reg_starts_at": "2026-10-31T18:30:00+00:00",
+      "reg_ends_at": "2026-12-31T18:29:00+00:00",
+      "starts_at": "2027-01-24T03:30:00+00:00",
+      "ends_at": "2027-01-24T11:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 733 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-11-01T12:31:26.451085+00:00",
+      "updated_at": "2026-12-30T13:33:21.452010+00:00"
+    },
+    {
+      "id": "bbae09226b2144b4099ad75ed6d26690b874c6428490de2093dd9551089a4bf4",
+      "fingerprint": "bbae09226b2144b4099ad75ed6d26690b874c6428490de2093dd9551089a4bf4",
+      "name": "HACK WITH GDG S4",
+      "title": "HACK WITH GDG S4",
+      "link": "https://hack-with-gdg-s4.devfolio.co",
+      "url": "https://hack-with-gdg-s4.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-12-31T18:29:00+00:00",
+      "reg_starts_at": "2026-08-23T18:30:00+00:00",
+      "reg_ends_at": "2026-12-31T18:29:00+00:00",
+      "starts_at": "2027-01-22T12:30:00+00:00",
+      "ends_at": "2027-01-24T00:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 1147 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-10-29T12:08:51.916834+00:00",
+      "updated_at": "2026-12-26T12:17:48.308370+00:00"
+    },
+    {
+      "id": "453cc1864e98104e5ffce5f3a75b3268223bbcd1b4adaab0ec0e77cf70294d77",
+      "fingerprint": "453cc1864e98104e5ffce5f3a75b3268223bbcd1b4adaab0ec0e77cf70294d77",
+      "name": "GOA BUILDATHON 27",
+      "title": "GOA BUILDATHON 27",
+      "link": "https://goa-buildathon.devfolio.co",
+      "url": "https://goa-buildathon.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-12-31T18:29:00+00:00",
+      "reg_starts_at": "2026-10-29T14:00:00+00:00",
+      "reg_ends_at": "2026-12-31T18:29:00+00:00",
+      "starts_at": "2027-01-16T03:30:00+00:00",
+      "ends_at": "2027-01-17T09:00:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 1341 participants",
+      "tags": [
+        "no restrictions"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-12-09T19:51:48.619850+00:00",
+      "updated_at": "2026-12-30T13:33:21.452428+00:00"
+    },
+    {
+      "id": "31faed5030b5f1c92bbbf10f6975a96e20868093bbf436620ddf9621e18607ab",
+      "fingerprint": "31faed5030b5f1c92bbbf10f6975a96e20868093bbf436620ddf9621e18607ab",
+      "name": "Techacks 5.0",
+      "title": "Techacks 5.0",
+      "link": "https://techacks05.devfolio.co",
+      "url": "https://techacks05.devfolio.co",
+      "source": "Devfolio",
+      "deadline": "2026-12-31T18:29:00+00:00",
+      "reg_starts_at": "2026-11-08T03:30:00+00:00",
+      "reg_ends_at": "2026-12-31T18:29:00+00:00",
+      "starts_at": "2027-01-15T03:30:00+00:00",
+      "ends_at": "2027-01-16T09:30:00+00:00",
+      "description": "Devfolio Hackathon (In-Person) • 1351 participants",
+      "tags": [
+        "ai",
+        "hardware",
+        "healthtech"
+      ],
+      "prize": "Unknown",
+      "location": "In-Person",
+      "status": "ended",
+      "benefits": [],
+      "created_at": "2026-12-10T21:51:33.527694+00:00",
+      "updated_at": "2026-12-30T13:33:21.452869+00:00"
     }
   ]
 }
